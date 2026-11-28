@@ -2929,7 +2929,7 @@
  },
  "/en/events/622e6bf899602431e9bed4f9460521c6-Celebration-Ordre-de-Malte-Monegasque": {
   "vuLe": "2026-10-19",
-  "etat": "importe",
+  "etat": "deja",
   "detail": "Celebration Ordre de Malte Monegasque",
   "majLe": "2026-11-28"
  },
@@ -2953,7 +2953,7 @@
  },
  "/en/events/00aeb7734cdf3f4d968119296a0a7194-Celebration-Ordre-de-Malte-Monegasque": {
   "vuLe": "2026-10-19",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "Celebration Ordre de Malte Monegasque",
   "majLe": "2026-11-28"
  },
@@ -3775,7 +3775,7 @@
  },
  "/en/events/d35abc50dd05a9d0a9b42c24fa9c9538-ECHANGES-AUTOUR-DE-LA-PARENTALITE-DISCUTONS-EN": {
   "vuLe": "2026-11-27",
-  "etat": "importe",
+  "etat": "deja",
   "detail": "ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN",
   "majLe": "2026-11-28"
  },
@@ -3829,7 +3829,7 @@
  },
  "/en/events/198219479e0cc32a8fc7bffa9acd63e4-Monaco-and-Spain-five-centuries-of-shared-history": {
   "vuLe": "2026-11-27",
-  "etat": "importe",
+  "etat": "deja",
   "detail": "Monaco and Spain five centuries of shared history",
   "majLe": "2026-11-28"
  },
@@ -3907,7 +3907,7 @@
  },
  "/en/events/b7e24e2a642db397f359a73d64a87626-ECHANGES-AUTOUR-DE-LA-PARENTALITE-DISCUTONS-EN": {
   "vuLe": "2026-11-27",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN",
   "majLe": "2026-11-28"
  },
@@ -3961,7 +3961,7 @@
  },
  "/en/events/8cf94900816140e3ddc7373802dfdec9-Les-jeudis-de-l-Agora": {
   "vuLe": "2026-11-27",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "Les jeudis de l Agora",
   "majLe": "2026-11-28"
  },
@@ -3997,7 +3997,7 @@
  },
  "/en/events/d43d6ad11132b9d33488456f87790b27-Visions-of-Mountains-and-Light": {
   "vuLe": "2026-11-27",
-  "etat": "importe",
+  "etat": "deja",
   "detail": "Visions of Mountains and Light",
   "majLe": "2026-11-28"
  },
@@ -4105,7 +4105,7 @@
  },
  "/en/events/6405b62d2b4a4a40621065deb39f8bce-NOCTURNE-ACOUSMATIQUE-2": {
   "vuLe": "2026-11-27",
-  "etat": "importe",
+  "etat": "deja",
   "detail": "NOCTURNE ACOUSMATIQUE 2",
   "majLe": "2026-11-28"
  },
