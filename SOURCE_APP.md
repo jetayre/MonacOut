@@ -1,6 +1,6 @@
 # MONAC'OUT — LE CODE DE L'APPLICATION
 
-**29 novembre 2026.** 42 fichiers, 627 Ko.
+**29 novembre 2026.** 42 fichiers, 628 Ko.
 Chaque fichier est reproduit **intégralement et tel quel** : rien n'est coupé,
 résumé ni reformaté.
 
@@ -37,7 +37,7 @@ résumé ni reformaté.
 | `src/components/screens/DetailScreen.jsx` | 13.2 Ko |
 | `src/components/screens/FavoritesScreen.jsx` | 6.2 Ko |
 | `src/components/screens/FriendsScreen.jsx` | 23.4 Ko |
-| `src/components/screens/HomeScreen.jsx` | 121.1 Ko |
+| `src/components/screens/HomeScreen.jsx` | 122.2 Ko |
 | `src/components/screens/MapScreen.jsx` | 9.2 Ko |
 | `src/components/screens/ProfileScreen.jsx` | 9.0 Ko |
 | `src/components/screens/WelcomeScreen.jsx` | 3.2 Ko |
@@ -51,7 +51,7 @@ résumé ni reformaté.
 | `src/lib/habillage.js` | 3.7 Ko |
 | `src/lib/invite.js` | 4.8 Ko |
 | `src/lib/itineraire.js` | 1.6 Ko |
-| `src/lib/mediatheque.js` | 68.3 Ko |
+| `src/lib/mediatheque.js` | 68.9 Ko |
 | `src/lib/phone.js` | 3.4 Ko |
 | `src/lib/prenom.js` | 3.9 Ko |
 | `src/lib/reservation.js` | 7.4 Ko |
@@ -7814,12 +7814,24 @@ export default function HomeScreen({ favorites = [], onToggleFav, onCategoryClic
           // ⚠️ Toujours soumis à la proximité : on n'épingle pas en haut de
           //    l'accueil un événement du mois prochain.
           epingle: e.epingle ? 0 : 1,
+          // 🆕 CE QUI VIENT D'ARRIVER PASSE DEVANT. Stéphanie, 29 nov 2026 :
+          // « mets en 1er les nouveaux events, sinon on voit toujours la même
+          // chose le matin ». Le tri commençait par la proximité : les mêmes
+          // sorties du jour gagnaient chaque matin, et le mélange n'arrivait
+          // qu'en dernier départage — autant dire jamais.
+          // ⚠️ APRÈS la proximité, pas avant : c'est un agenda. Une nouveauté
+          //    de la semaine prochaine ne doit pas coiffer ce qui se passe ce
+          //    soir. On départage les sorties D'UN MÊME JOUR.
+          // `nouveau` est posé au build par gen-events-json : ajoutée il y a
+          // moins de 7 jours, d'après le registre des premières vues.
+          nouveau: e.nouveau ? 0 : 1,
           jours: joursAvant(e),
           phare: e.hot ? 0 : 1,
           photo: mediaDeLaFiche(e) ? 0 : 1,
           melange: tirage(e.id),
         }))
         .sort((a, b) => (a.jours - b.jours) || (a.epingle - b.epingle)
+                     || (a.nouveau - b.nouveau)
                      || (a.phare - b.phare)
                      || (a.photo - b.photo) || (a.melange - b.melange))
         .slice(0, 4).map(x => x.e)
@@ -7866,8 +7878,10 @@ export default function HomeScreen({ favorites = [], onToggleFav, onCategoryClic
   const misEnAvant = duMoment.length <= 4
     ? duMoment
     : duMoment
-        .map((e, index) => ({ e, index, rang: rangDeVisite(e.id) }))
-        .sort((a, b) => a.rang - b.rang)          // on tire les quatre…
+        // 🆕 Les nouveautés passent aussi dans la vitrine : à nombre égal de
+        //    places, on montre d'abord ce qui vient d'être ajouté.
+        .map((e, index) => ({ e, index, nouveau: e.nouveau ? 0 : 1, rang: rangDeVisite(e.id) }))
+        .sort((a, b) => (a.nouveau - b.nouveau) || (a.rang - b.rang))   // on tire les quatre…
         .slice(0, 4)
         .sort((a, b) => a.index - b.index)        // …puis on rétablit l'heure
         .map(x => x.e);
@@ -11096,9 +11110,18 @@ const AMBIANCE_PAR_NOM = new Map(AMBIANCES.map(a => [a.f.replace(/\.webp$/, ""),
  *    milieu d'une semaine.
  */
 function numeroDeSemaine(d = new Date()) {
-  const ORIGINE = Date.UTC(2026, 0, 5);            // lundi 5 janvier 2026
+  // 🔄 DEVENU UN NUMÉRO DE JOUR, le 29 nov 2026. Stéphanie : « change un peu
+  // les images, sinon on voit toujours la même chose le matin ».
+  // La rotation était HEBDOMADAIRE : une même carte gardait sa photo sept
+  // jours, et comme l'app se consulte une à deux fois par semaine, beaucoup de
+  // gens ne voyaient jamais le changement. Au jour, la même carte revue le
+  // lendemain a changé d'image.
+  // ⚠️ Le nom de la fonction est conservé : il est utilisé ailleurs, et le
+  //    renommer pour la beauté du geste ferait un diff illisible pour un gain
+  //    nul. Son commentaire dit ce qu'elle fait.
+  const ORIGINE = Date.UTC(2026, 0, 5);
   const jour = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
-  return Math.floor((jour - ORIGINE) / 604800000); // 7 × 24 × 3600 × 1000
+  return Math.floor((jour - ORIGINE) / 86400000);  // 24 × 3600 × 1000
 }
 
 export function imageAmbiance(event, decalage = 0) {
