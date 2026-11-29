@@ -715,9 +715,18 @@ const AMBIANCE_PAR_NOM = new Map(AMBIANCES.map(a => [a.f.replace(/\.webp$/, ""),
  *    milieu d'une semaine.
  */
 function numeroDeSemaine(d = new Date()) {
-  const ORIGINE = Date.UTC(2026, 0, 5);            // lundi 5 janvier 2026
+  // 🔄 DEVENU UN NUMÉRO DE JOUR, le 29 nov 2026. Stéphanie : « change un peu
+  // les images, sinon on voit toujours la même chose le matin ».
+  // La rotation était HEBDOMADAIRE : une même carte gardait sa photo sept
+  // jours, et comme l'app se consulte une à deux fois par semaine, beaucoup de
+  // gens ne voyaient jamais le changement. Au jour, la même carte revue le
+  // lendemain a changé d'image.
+  // ⚠️ Le nom de la fonction est conservé : il est utilisé ailleurs, et le
+  //    renommer pour la beauté du geste ferait un diff illisible pour un gain
+  //    nul. Son commentaire dit ce qu'elle fait.
+  const ORIGINE = Date.UTC(2026, 0, 5);
   const jour = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
-  return Math.floor((jour - ORIGINE) / 604800000); // 7 × 24 × 3600 × 1000
+  return Math.floor((jour - ORIGINE) / 86400000);  // 24 × 3600 × 1000
 }
 
 export function imageAmbiance(event, decalage = 0) {

@@ -1541,12 +1541,24 @@ export default function HomeScreen({ favorites = [], onToggleFav, onCategoryClic
           // ⚠️ Toujours soumis à la proximité : on n'épingle pas en haut de
           //    l'accueil un événement du mois prochain.
           epingle: e.epingle ? 0 : 1,
+          // 🆕 CE QUI VIENT D'ARRIVER PASSE DEVANT. Stéphanie, 29 nov 2026 :
+          // « mets en 1er les nouveaux events, sinon on voit toujours la même
+          // chose le matin ». Le tri commençait par la proximité : les mêmes
+          // sorties du jour gagnaient chaque matin, et le mélange n'arrivait
+          // qu'en dernier départage — autant dire jamais.
+          // ⚠️ APRÈS la proximité, pas avant : c'est un agenda. Une nouveauté
+          //    de la semaine prochaine ne doit pas coiffer ce qui se passe ce
+          //    soir. On départage les sorties D'UN MÊME JOUR.
+          // `nouveau` est posé au build par gen-events-json : ajoutée il y a
+          // moins de 7 jours, d'après le registre des premières vues.
+          nouveau: e.nouveau ? 0 : 1,
           jours: joursAvant(e),
           phare: e.hot ? 0 : 1,
           photo: mediaDeLaFiche(e) ? 0 : 1,
           melange: tirage(e.id),
         }))
         .sort((a, b) => (a.jours - b.jours) || (a.epingle - b.epingle)
+                     || (a.nouveau - b.nouveau)
                      || (a.phare - b.phare)
                      || (a.photo - b.photo) || (a.melange - b.melange))
         .slice(0, 4).map(x => x.e)
@@ -1593,8 +1605,10 @@ export default function HomeScreen({ favorites = [], onToggleFav, onCategoryClic
   const misEnAvant = duMoment.length <= 4
     ? duMoment
     : duMoment
-        .map((e, index) => ({ e, index, rang: rangDeVisite(e.id) }))
-        .sort((a, b) => a.rang - b.rang)          // on tire les quatre…
+        // 🆕 Les nouveautés passent aussi dans la vitrine : à nombre égal de
+        //    places, on montre d'abord ce qui vient d'être ajouté.
+        .map((e, index) => ({ e, index, nouveau: e.nouveau ? 0 : 1, rang: rangDeVisite(e.id) }))
+        .sort((a, b) => (a.nouveau - b.nouveau) || (a.rang - b.rang))   // on tire les quatre…
         .slice(0, 4)
         .sort((a, b) => a.index - b.index)        // …puis on rétablit l'heure
         .map(x => x.e);
