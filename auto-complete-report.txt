@@ -1,25 +1,23 @@
 PrinciPocket : 300 fiches scannées.
-  SKIP « Concert Handel’s Messiah - Saturday 28th November 2026 » [Sam 28 nov 2026] — heure inconnue
-  = « Getting Started with a Mac Computer - Level 2 » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
-  SKIP « Retraite spirituelle à l'École de saint Augustin » [Dim 29 nov 2026] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/retraite-spirituelle-a-lecole-de-saint-augustin https://www.fcfrealestate.com https://www.montecarlomultimedia.com
   SKIP « Concert de chant baroque » [Dim 29 nov 2026] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/concert-de-chant-baroque https://www.fcfrealestate.com https://www.montecarlomultimedia.com
+  SKIP « Retraite spirituelle à l'École de saint Augustin » [Dim 29 nov 2026] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/retraite-spirituelle-a-lecole-de-saint-augustin https://www.fcfrealestate.com https://www.montecarlomultimedia.com
   SKIP « WIN-WIN » [Dim 29 nov 2026] — heure inconnue
-  SKIP « ROLL, LITTLE GALETTE! » [Dim 29 nov 2026] — heure inconnue
-  SKIP « Tant qu’un cœur bat… De la mort imminente à la greffe d’un cœur » [Mer 16 déc 2026] — heure inconnue
   = « Getting started with iPhone - Level 1 » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
-  SKIP « Résonance festival 2026 » [Jeu 10 déc 2026] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://www.festivalresonance.com/ https://www.fcfrealestate.com https://www.montecarlomultimedia.com
+  SKIP « ROLL, LITTLE GALETTE! » [Dim 29 nov 2026] — heure inconnue
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
+  SKIP « Tant qu’un cœur bat… De la mort imminente à la greffe d’un cœur » [Mer 16 déc 2026] — heure inconnue
   = « ChatGPT: Discover the World of Artificial Intelligence » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
+  SKIP « Résonance festival 2026 » [Jeu 10 déc 2026] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://www.festivalresonance.com/ https://www.fcfrealestate.com https://www.montecarlomultimedia.com
   SKIP « Patinoire de Monaco » [Ven 4 déc 2026] — heure inconnue
   SKIP « Patinoire de Monaco » [Dim 7 mar 2027] — heure inconnue
   = « Getting started with Android phone - Level 1 » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
-  ~ « Monday at the archives: November programme B » [Lun 30 nov 2026] — heure non publiée → « En journée »
-  = « Monday at the archives: November programme B » [Lun 30 nov 2026] — déjà couvert par une expo en cours au même lieu
   = « The "wedding of the century" on television and film » [Jeu 10 déc 2026] — déjà couvert par une expo en cours au même lieu
   = « Getting Started with a Windows Computer - Level 1 » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   SKIP « THE OTHER » [Dim 13 déc 2026] — heure inconnue
   SKIP « Bal de Noël 2026 » [Ven 11 déc 2026] — heure inconnue
   = « Apprendre à reconnaitre les arnaques en ligne » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
+  ~ « Monday at the archives: November programme B » [Lun 30 nov 2026] — heure non publiée → « En journée »
+  = « Monday at the archives: November programme B » [Lun 30 nov 2026] — déjà couvert par une expo en cours au même lieu
   = « Children's workshops, storytelling for ages 3 to 5 » [Sam 12 déc 2026] — une fiche existe déjà à ce lieu ce jour-là (nom écrit autrement)
   = « Getting Started with a Mac Computer - Level 1 » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Getting started with iPhone - Level 2 » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
@@ -42,5 +40,6 @@ PrinciPocket : 300 fiches scannées.
   = « JAZZ IMPRESSIONS » [Dim 21 mar 2027] — déjà couvert par une expo en cours au même lieu
   ~ « A Wedding in the Spotlight. Rainier III and Grace Kelly. 12–19 April 1956 » [Ven 26 fév 2027] — heure non publiée → « En journée »
   = « A Wedding in the Spotlight. Rainier III and Grace Kelly. 12–19 April 1956 » [Ven 26 fév 2027] — déjà couvert par une expo en cours au même lieu
+  SKIP « JMJ 2027 à Séoul 🇰🇷 » [Mar 10 août 2027] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/jmj-2027-a-seoul https://www.fcfrealestate.com https://www.montecarlomultimedia.com
 
 AJOUTÉS : 0
