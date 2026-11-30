@@ -1,6 +1,13 @@
 LIENS MORTS DES FICHES MonacOut
-Contrôle du 2026-11-29 — 109 liens, 2323 fiches.
+Contrôle du 2026-11-30 — 106 liens, 2312 fiches.
 Un lien mort = « Réserver » ouvre une page vide. À remplacer par le site officiel
 du lieu (jamais un agrégateur, jamais un lien inventé — règle 16).
 
-✅ Aucun lien mort.
+■ https://lillysclub.com/
+   HTTP 404 — page inexistante — 6 fiche(s)
+     · [id 1664692] Sam 19 déc LILLY'S CLUB NIGHT — Lilly's Club
+     · [id 1664693] Sam 16 jan LILLY'S CLUB NIGHT — Lilly's Club
+     · [id 1664694] Sam 20 fév LILLY'S CLUB NIGHT — Lilly's Club
+     · [id 1664695] Sam 20 mar LILLY'S CLUB NIGHT — Lilly's Club
+     · [id 1664696] Sam 17 avr LILLY'S CLUB NIGHT — Lilly's Club
+     … et 1 autre(s)
