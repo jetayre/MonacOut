@@ -1,15 +1,6 @@
 {
-  "generatedAt": "2026-11-30T10:48:31.840Z",
+  "generatedAt": "2026-11-30T10:51:24.412Z",
   "events": [
-    {
-      "date": "Dim 29 nov",
-      "iso": "2026-11-29",
-      "time": "En journée",
-      "title": "FRANCIS BACON PETER BEARD FIGURES IN THE RAW",
-      "venue": "Francis Bacon MB Art Foundation",
-      "quarter": "Monte-Carlo",
-      "emoji": "🖼️"
-    },
     {
       "date": "Lun 30 nov",
       "iso": "2026-11-30",
@@ -20,8 +11,17 @@
       "emoji": "🍽️"
     },
     {
-      "date": "Dim 29 nov",
-      "iso": "2026-11-29",
+      "date": "Lun 30 nov",
+      "iso": "2026-11-30",
+      "time": "En journée",
+      "title": "FRANCIS BACON PETER BEARD FIGURES IN THE RAW",
+      "venue": "Francis Bacon MB Art Foundation",
+      "quarter": "Monte-Carlo",
+      "emoji": "🖼️"
+    },
+    {
+      "date": "Lun 30 nov",
+      "iso": "2026-11-30",
       "time": "09h00 — 18h00",
       "title": "MAGIES D'AILLEURS ANTHROPOLOGIE",
       "venue": "Musée d'Anthropologie Préhistorique",
@@ -29,8 +29,8 @@
       "emoji": "🦴"
     },
     {
-      "date": "Dim 29 nov",
-      "iso": "2026-11-29",
+      "date": "Lun 30 nov",
+      "iso": "2026-11-30",
       "time": "09h00 — 19h00",
       "title": "JARDIN EXOTIQUE ET GROTTE",
       "venue": "62 bd du Jardin Exotique",
@@ -38,31 +38,13 @@
       "emoji": "🌵"
     },
     {
-      "date": "Dim 29 nov",
-      "iso": "2026-11-29",
+      "date": "Lun 30 nov",
+      "iso": "2026-11-30",
       "time": "09h30 — 17h30",
       "title": "UN MARIAGE SOUS LES PROJECTEURS",
       "venue": "Institut Audiovisuel",
       "quarter": "Monaco",
       "emoji": "🎬"
-    },
-    {
-      "date": "Dim 29 nov",
-      "iso": "2026-11-29",
-      "time": "11h00 — 19h00",
-      "title": "LE JEU DE LA ROSE ET DU CARRÉ 8 FLAGS",
-      "venue": "Villa Paloma",
-      "quarter": "Monaco",
-      "emoji": "🚩"
-    },
-    {
-      "date": "Dim 29 nov",
-      "iso": "2026-11-29",
-      "time": "11h00 — 19h00",
-      "title": "VICTOR BRAUNER L'AVENTURE MAGIQUE",
-      "venue": "Villa Paloma",
-      "quarter": "Monaco",
-      "emoji": "🖼️"
     },
     {
       "date": "Lun 30 nov",
@@ -72,6 +54,24 @@
       "venue": "Musées de Monaco",
       "quarter": "Monaco",
       "emoji": "🏛️"
+    },
+    {
+      "date": "Lun 30 nov",
+      "iso": "2026-11-30",
+      "time": "11h00 — 19h00",
+      "title": "LE JEU DE LA ROSE ET DU CARRÉ 8 FLAGS",
+      "venue": "Villa Paloma",
+      "quarter": "Monaco",
+      "emoji": "🚩"
+    },
+    {
+      "date": "Lun 30 nov",
+      "iso": "2026-11-30",
+      "time": "11h00 — 19h00",
+      "title": "VICTOR BRAUNER L'AVENTURE MAGIQUE",
+      "venue": "Villa Paloma",
+      "quarter": "Monaco",
+      "emoji": "🖼️"
     }
   ]
 }

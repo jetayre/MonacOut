@@ -334,11 +334,25 @@ jobs:
       # vers un liens-morts.txt vieux de plusieurs jours qui disait « aucun lien mort »,
       # pendant que l'étape en signalait deux. Une alerte qui pointe vers un fichier
       # périmé ne vaut pas mieux que pas d'alerte.
+      # 🩺 LA PAGE DE SANTÉ, en dernier pour voir l'état FINAL de la nuit.
+      # Stéphanie, 30 nov 2026 : « trouve un système que ça ne se reproduise
+      # plus ». Le vrai défaut n'était aucun des bugs : c'était que chacun
+      # avait été détecté quelque part et que personne n'était prévenu. Cette
+      # page est publiée avec le site — une adresse à mettre en favori, lisible
+      # depuis n'importe quel téléphone, sans compte, sans outil, sans clé API.
+      # ⚠️ Elle porte sa date EN GRAND : si le passage de nuit meurt, la page
+      #    ne bouge plus, et une date d'hier est elle-même l'alerte. C'est la
+      #    seule façon qu'un rapport ait de signaler sa propre absence.
+      - name: "🩺 Page de santé"
+        if: always()
+        continue-on-error: true
+        run: node scripts/sante.mjs
+
       - name: "📄 Publier les rapports des contrôles d'après-build"
         if: always()
         continue-on-error: true
         run: |
-          for f in liens-morts.txt verify-events-report.txt; do
+          for f in liens-morts.txt verify-events-report.txt public/sante.html public/sante.json premieres-vues.json; do
             if [ -f "$f" ]; then git add -f "$f"; fi
           done
           if ! git diff --quiet --cached; then
