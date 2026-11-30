@@ -47,12 +47,21 @@ const REGISTRE_VUES = join(ROOT, 'premieres-vues.json');
 const AUJ = new Date().toISOString().slice(0, 10);
 const FENETRE_NOUVEAU = 7;   // jours
 
+// 🚨 LE PIÈGE DU PREMIER REMPLISSAGE, et je suis tombé dedans.
+// Le 29 nov, j'ai cru l'avoir évité avec « on ne marque rien si le registre est
+// vide ». Le premier passage a bien marqué 0 fiche — mais il a daté les 2 323
+// identifiants du JOUR MÊME. Au deuxième passage, le registre n'était plus
+// vide, et les 2 323 dataient de la veille : **tout est sorti « nouveau »**.
+// La garde protégeait le premier passage, pas le second.
+// ➜ On note la date d'AMORÇAGE. Tout ce qui porte cette date-là est « connu
+//   d'avant », jamais nouveau. Seuls les identifiants apparus APRÈS comptent.
 let vues = {};
-let registreExistait = false;
-try {
-  vues = JSON.parse(readFileSync(REGISTRE_VUES, 'utf8'));
-  registreExistait = Object.keys(vues).length > 0;
-} catch { /* premier passage */ }
+try { vues = JSON.parse(readFileSync(REGISTRE_VUES, 'utf8')); }
+catch { /* premier passage */ }
+
+const premierPassage = !vues.__amorcage;
+if (premierPassage) vues.__amorcage = AUJ;
+const AMORCAGE = vues.__amorcage;
 
 const vivants = new Set(ALL_EVENTS.map(e => String(e.id)));
 for (const e of ALL_EVENTS) {
@@ -60,23 +69,38 @@ for (const e of ALL_EVENTS) {
   if (!vues[k]) vues[k] = AUJ;
 }
 // On oublie les fiches disparues : le registre ne doit pas gonfler indéfiniment.
-for (const k of Object.keys(vues)) if (!vivants.has(k)) delete vues[k];
+for (const k of Object.keys(vues)) if (k !== '__amorcage' && !vivants.has(k)) delete vues[k];
 writeFileSync(REGISTRE_VUES, JSON.stringify(vues, null, 0), 'utf8');
 
+// 🚨 UN IDENTIFIANT NEUF N'EST PAS UN ÉVÉNEMENT NEUF, et c'est le deuxième
+// piège du même jour. Les scripts à fenêtre glissante — soirées du jour,
+// musées, cinéma, danse, chorales, bien-être, nightlife — frappent de NOUVEAUX
+// identifiants chaque nuit, simplement parce que l'horizon avance d'un jour.
+// Résultat au premier essai : 457 fiches « nouvelles », dont 456 n'étaient que
+// la énième occurrence d'une carte quotidienne. Une seule l'était vraiment.
+// ➜ Seules les fiches SANS marqueur de générateur peuvent être « nouvelles ».
+//   Ces marqueurs existent déjà, chacun posé par son script pour pouvoir
+//   retirer ses propres lignes : on s'en sert ici comme signature.
+const MARQUEURS_GENERATEUR = ['bam', 'bdj', 'bridge', 'chs', 'dns', 'esap',
+                              'mdj', 'mdn', 'nlg', 'sdj', 'tdm', 'weeklyFilms', 'recap'];
+const estGeneree = (e) => MARQUEURS_GENERATEUR.some(m => e[m]);
+
 const estNouveau = (id) => {
-  if (!registreExistait) return false;          // premier passage : on ne sait pas
   const d = vues[String(id)];
   if (!d) return false;
+  // ⚠️ Le lot d'amorçage n'est jamais « nouveau » : on ne savait simplement
+  //    pas encore quand ces fiches étaient arrivées.
+  if (d === AMORCAGE) return false;
   const jours = Math.floor((Date.parse(AUJ) - Date.parse(d)) / 86400000);
   return jours >= 0 && jours < FENETRE_NOUVEAU;
 };
-const nbNouveaux = ALL_EVENTS.filter(e => estNouveau(e.id)).length;
+const nbNouveaux = ALL_EVENTS.filter(e => !estGeneree(e) && estNouveau(e.id)).length;
 
 const events = ALL_EVENTS.map(e => ({
   ...e,
   title: e.title.replace(/\s*ⓘ\s*$/, ""),
   titleEn: e.titleEn ? e.titleEn.replace(/\s*ⓘ\s*$/, "") : e.titleEn,
-  ...(estNouveau(e.id) ? { nouveau: true } : {}),
+  ...(!estGeneree(e) && estNouveau(e.id) ? { nouveau: true } : {}),
 }));
 
 const payload = {

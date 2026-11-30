@@ -1,24 +1,6 @@
 {
-  "generatedAt": "2026-11-29T22:40:11.738Z",
+  "generatedAt": "2026-11-30T10:48:31.840Z",
   "events": [
-    {
-      "date": "Dim 29 nov",
-      "iso": "2026-11-29",
-      "time": "En journée",
-      "title": "BEKING CRITÉRIUM CARITATIF PORT HERCULE",
-      "venue": "Port Hercule",
-      "quarter": "La Condamine",
-      "emoji": "🚴"
-    },
-    {
-      "date": "Dim 29 nov",
-      "iso": "2026-11-29",
-      "time": "10h00 — 20h00",
-      "title": "MONTE-CARLO GASTRONOMIE CHAPITEAU DE FONTVIEILLE",
-      "venue": "Chapiteau de Fontvieille",
-      "quarter": "Fontvieille",
-      "emoji": "🍽️"
-    },
     {
       "date": "Dim 29 nov",
       "iso": "2026-11-29",
@@ -29,13 +11,13 @@
       "emoji": "🖼️"
     },
     {
-      "date": "Dim 29 nov",
-      "iso": "2026-11-29",
-      "time": "08h30 — 13h00",
-      "title": "CHALLENGE PRINCE ALBERT II COASTAL ROWING",
-      "venue": "Port Hercule de Monaco",
-      "quarter": "La Condamine",
-      "emoji": "🎪"
+      "date": "Lun 30 nov",
+      "iso": "2026-11-30",
+      "time": "10h00 — 18h00",
+      "title": "MONTE-CARLO GASTRONOMIE CHAPITEAU DE FONTVIEILLE",
+      "venue": "Chapiteau de Fontvieille",
+      "quarter": "Fontvieille",
+      "emoji": "🍽️"
     },
     {
       "date": "Dim 29 nov",
@@ -67,11 +49,29 @@
     {
       "date": "Dim 29 nov",
       "iso": "2026-11-29",
-      "time": "9h30 → 18h30",
-      "title": "MESSE DIMANCHE",
-      "venue": "9 paroisses",
+      "time": "11h00 — 19h00",
+      "title": "LE JEU DE LA ROSE ET DU CARRÉ 8 FLAGS",
+      "venue": "Villa Paloma",
       "quarter": "Monaco",
-      "emoji": "⛪"
+      "emoji": "🚩"
+    },
+    {
+      "date": "Dim 29 nov",
+      "iso": "2026-11-29",
+      "time": "11h00 — 19h00",
+      "title": "VICTOR BRAUNER L'AVENTURE MAGIQUE",
+      "venue": "Villa Paloma",
+      "quarter": "Monaco",
+      "emoji": "🖼️"
+    },
+    {
+      "date": "Lun 30 nov",
+      "iso": "2026-11-30",
+      "time": "10h00",
+      "title": "MUSÉES 4 OUVERTS À MONACO",
+      "venue": "Musées de Monaco",
+      "quarter": "Monaco",
+      "emoji": "🏛️"
     }
   ]
 }
