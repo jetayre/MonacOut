@@ -5,9 +5,13 @@ du lieu (jamais un agrégateur, jamais un lien inventé — règle 16).
 
 ■ https://lillysclub.com/
    HTTP 404 — page inexistante — 6 fiche(s)
-     · [id 1668817] Sam 19 déc LILLY'S CLUB NIGHT — Lilly's Club
-     · [id 1668818] Sam 16 jan LILLY'S CLUB NIGHT — Lilly's Club
-     · [id 1668819] Sam 20 fév LILLY'S CLUB NIGHT — Lilly's Club
-     · [id 1668820] Sam 20 mar LILLY'S CLUB NIGHT — Lilly's Club
-     · [id 1668821] Sam 17 avr LILLY'S CLUB NIGHT — Lilly's Club
+     · [id 1672962] Sam 19 déc LILLY'S CLUB NIGHT — Lilly's Club
+     · [id 1672963] Sam 16 jan LILLY'S CLUB NIGHT — Lilly's Club
+     · [id 1672964] Sam 20 fév LILLY'S CLUB NIGHT — Lilly's Club
+     · [id 1672965] Sam 20 mar LILLY'S CLUB NIGHT — Lilly's Club
+     · [id 1672966] Sam 17 avr LILLY'S CLUB NIGHT — Lilly's Club
      … et 1 autre(s)
+
+■ https://www.montecarlosbm.com/fr/hotel-monaco/monte-carlo-bay
+   HTTP 404 — page inexistante — 1 fiche(s)
+     · [id 800006] Sam 12 déc LE NOEL DES ANIMAUX — Monte-Carlo Bay Hotel & Resort
