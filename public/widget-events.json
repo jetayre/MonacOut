@@ -1,24 +1,6 @@
 {
-  "generatedAt": "2026-11-30T14:46:31.475Z",
+  "generatedAt": "2026-12-01T05:14:11.041Z",
   "events": [
-    {
-      "date": "Lun 30 nov",
-      "iso": "2026-11-30",
-      "time": "10h00 — 18h00",
-      "title": "MONTE-CARLO GASTRONOMIE CHAPITEAU DE FONTVIEILLE",
-      "venue": "Chapiteau de Fontvieille",
-      "quarter": "Fontvieille",
-      "emoji": "🍽️"
-    },
-    {
-      "date": "Lun 30 nov",
-      "iso": "2026-11-30",
-      "time": "En journée",
-      "title": "FRANCIS BACON PETER BEARD FIGURES IN THE RAW",
-      "venue": "Francis Bacon MB Art Foundation",
-      "quarter": "Monte-Carlo",
-      "emoji": "🖼️"
-    },
     {
       "date": "Lun 30 nov",
       "iso": "2026-11-30",
@@ -49,15 +31,6 @@
     {
       "date": "Lun 30 nov",
       "iso": "2026-11-30",
-      "time": "10h00",
-      "title": "MUSÉES 4 OUVERTS À MONACO",
-      "venue": "Musées de Monaco",
-      "quarter": "Monaco",
-      "emoji": "🏛️"
-    },
-    {
-      "date": "Lun 30 nov",
-      "iso": "2026-11-30",
       "time": "11h00 — 19h00",
       "title": "LE JEU DE LA ROSE ET DU CARRÉ 8 FLAGS",
       "venue": "Villa Paloma",
@@ -72,6 +45,33 @@
       "venue": "Villa Paloma",
       "quarter": "Monaco",
       "emoji": "🖼️"
+    },
+    {
+      "date": "Mar 1 déc",
+      "iso": "2026-12-01",
+      "time": "10h00",
+      "title": "MUSÉES 6 OUVERTS À MONACO",
+      "venue": "Musées de Monaco",
+      "quarter": "Monaco",
+      "emoji": "🏛️"
+    },
+    {
+      "date": "Lun 30 nov",
+      "iso": "2026-11-30",
+      "time": "En journée",
+      "title": "WELLNESS BARS 5 ADRESSES À MONACO",
+      "venue": "Jus, matcha & bowls",
+      "quarter": "Monaco",
+      "emoji": "🥤"
+    },
+    {
+      "date": "Lun 30 nov",
+      "iso": "2026-11-30",
+      "time": "18h00 — 20h30",
+      "title": "BREATHWORK MÉDITATION MC DANCE MONACO",
+      "venue": "MC Dance Monaco",
+      "quarter": "Monaco",
+      "emoji": "🌬️"
     }
   ]
 }
