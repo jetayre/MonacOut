@@ -1,9 +1,27 @@
 {
-  "generatedAt": "2026-12-01T05:14:11.041Z",
+  "generatedAt": "2026-12-01T06:40:47.476Z",
   "events": [
     {
-      "date": "Lun 30 nov",
-      "iso": "2026-11-30",
+      "date": "Mar 1 déc",
+      "iso": "2026-12-01",
+      "time": "En journée",
+      "title": "JOURNÉE MONDIALE SIDA — VENTE AUX ENCHÈRES",
+      "venue": "Le Méridien Beach Plaza",
+      "quarter": "Larvotto",
+      "emoji": "🎗️"
+    },
+    {
+      "date": "Mar 1 déc",
+      "iso": "2026-12-01",
+      "time": "En journée",
+      "title": "JOURNÉE D'EXPERTISE ARTCURIAL MONACO",
+      "venue": "Artcurial",
+      "quarter": "Monaco",
+      "emoji": "🔨"
+    },
+    {
+      "date": "Mar 1 déc",
+      "iso": "2026-12-01",
       "time": "09h00 — 18h00",
       "title": "MAGIES D'AILLEURS ANTHROPOLOGIE",
       "venue": "Musée d'Anthropologie Préhistorique",
@@ -11,8 +29,8 @@
       "emoji": "🦴"
     },
     {
-      "date": "Lun 30 nov",
-      "iso": "2026-11-30",
+      "date": "Mar 1 déc",
+      "iso": "2026-12-01",
       "time": "09h00 — 19h00",
       "title": "JARDIN EXOTIQUE ET GROTTE",
       "venue": "62 bd du Jardin Exotique",
@@ -20,31 +38,13 @@
       "emoji": "🌵"
     },
     {
-      "date": "Lun 30 nov",
-      "iso": "2026-11-30",
+      "date": "Mar 1 déc",
+      "iso": "2026-12-01",
       "time": "09h30 — 17h30",
       "title": "UN MARIAGE SOUS LES PROJECTEURS",
       "venue": "Institut Audiovisuel",
       "quarter": "Monaco",
       "emoji": "🎬"
-    },
-    {
-      "date": "Lun 30 nov",
-      "iso": "2026-11-30",
-      "time": "11h00 — 19h00",
-      "title": "LE JEU DE LA ROSE ET DU CARRÉ 8 FLAGS",
-      "venue": "Villa Paloma",
-      "quarter": "Monaco",
-      "emoji": "🚩"
-    },
-    {
-      "date": "Lun 30 nov",
-      "iso": "2026-11-30",
-      "time": "11h00 — 19h00",
-      "title": "VICTOR BRAUNER L'AVENTURE MAGIQUE",
-      "venue": "Villa Paloma",
-      "quarter": "Monaco",
-      "emoji": "🖼️"
     },
     {
       "date": "Mar 1 déc",
@@ -56,22 +56,22 @@
       "emoji": "🏛️"
     },
     {
-      "date": "Lun 30 nov",
-      "iso": "2026-11-30",
-      "time": "En journée",
-      "title": "WELLNESS BARS 5 ADRESSES À MONACO",
-      "venue": "Jus, matcha & bowls",
+      "date": "Mar 1 déc",
+      "iso": "2026-12-01",
+      "time": "11h00 — 19h00",
+      "title": "LE JEU DE LA ROSE ET DU CARRÉ 8 FLAGS",
+      "venue": "Villa Paloma",
       "quarter": "Monaco",
-      "emoji": "🥤"
+      "emoji": "🚩"
     },
     {
-      "date": "Lun 30 nov",
-      "iso": "2026-11-30",
-      "time": "18h00 — 20h30",
-      "title": "BREATHWORK MÉDITATION MC DANCE MONACO",
-      "venue": "MC Dance Monaco",
+      "date": "Mar 1 déc",
+      "iso": "2026-12-01",
+      "time": "11h00 — 19h00",
+      "title": "VICTOR BRAUNER L'AVENTURE MAGIQUE",
+      "venue": "Villa Paloma",
       "quarter": "Monaco",
-      "emoji": "🌬️"
+      "emoji": "🖼️"
     }
   ]
 }
