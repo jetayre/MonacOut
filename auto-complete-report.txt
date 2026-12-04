@@ -1,5 +1,4 @@
-PrinciPocket : 281 fiches scannées.
-  = « ChatGPT: Discover the World of Artificial Intelligence » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
+PrinciPocket : 275 fiches scannées.
   SKIP « Patinoire de Monaco » [Ven 4 déc 2026] — heure inconnue
   SKIP « Patinoire de Monaco » [Dim 7 mar 2027] — heure inconnue
   = « Getting started with Android phone - Level 1 » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
