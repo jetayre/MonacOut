@@ -1,12 +1,11 @@
 CONTRÔLE DE QUALITÉ DES FICHES MonacOut
-2256 fiches inspectées le 2026-12-05.
+2263 fiches inspectées le 2026-12-05.
 Ce fichier SIGNALE, il ne corrige rien. L'agent chercheur l'utilise pour enrichir.
 
-■ DOUBLONS PROBABLES — même lieu, même jour qu'une série existante (4)
+■ DOUBLONS PROBABLES — même lieu, même jour qu'une série existante (3)
    · Sam 12 déc · THE TENT — même lieu et même jour qu'une série de 4 fiches « L'AUTRE » (id 800001)
-   · Sam 19 déc · ATELIER DANSE EN FAMILLE — même lieu et même jour qu'une série de 3 fiches « BRONIA AND ALTRO CANTO » (id 800225)
    · Mer 30 déc · COMPRENDRE L IDENTITE NUMERIQUE AVEC MCONNECT — même lieu et même jour qu'une série de 5 fiches « APPELS INDESIRABLES DES SOLUTIONS GRATUITES POUR LES BLOQUER » (id 962009)
-   · Jeu 31 déc · EIFFEL FOLLIE'S 2ᵉ SÉANCE — même lieu et même jour qu'une série de 3 fiches « EIFFEL FOLLIE'S » (id 990010)
+   · Jeu 31 déc · EIFFEL FOLLIE'S 2ᵉ SÉANCE — même lieu et même jour qu'une série de 3 fiches « EIFFEL FOLLIE'S » (id 990009)
 
 ■ FICHES SANS CONTENU — la description répète le titre (63)
    · Sam 5 déc · RANDO SPI — description = titre (id 800067)
@@ -21,6 +20,7 @@ Ce fichier SIGNALE, il ne corrige rien. L'agent chercheur l'utilise pour enrichi
    · Mer 9 déc · ANIMATION JEUX AU MARCHE DE LA CONDAMINE — description = titre (id 800080)
    · Mer 9 déc · CONCERT FAMILLE ALICE AU PAYS DES MERVEILLES — description = titre (id 800072)
    · Jeu 10 déc · CONCERT CANTATA A 2 — description = titre (id 800073)
+   · Ven 11 déc · ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN — description = titre (id 800063)
    · Ven 11 déc · PAUSE ECRITURE ANIMEE PAR ERIC LAFITTE — description = titre (id 800075)
    · Ven 11 déc · CONCERT LIVE WILD ROSES DUO INDIE FOLK — description = titre (id 800077)
    · Ven 11 déc · SALVE REGINA CONCERT SPIRITUEL — description = titre (id 800083)
@@ -29,7 +29,6 @@ Ce fichier SIGNALE, il ne corrige rien. L'agent chercheur l'utilise pour enrichi
    · Dim 13 déc · CHRISTMAS WREATH WORKSHOP — description = titre (id 800002)
    · Dim 13 déc · CONCERT DE NOEL A LA BOUGIE — description = titre (id 800088)
    · Mar 15 déc · PICNIC MUSIC UN CONCERT SUR GRAND ECRAN POUR ACCOMPAGNER VOT… — description = titre (id 800078)
-   · Mar 15 déc · ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN — description = titre (id 800063)
    · Jeu 17 déc · LES JEUDIS DE L AGORA — description = titre (id 800028)
    · Sam 19 déc · VOLLEY BALL EFB JOURNEE 10 ASS SPORTIVE DE MONACO ISTRES PRO… — description = titre (id 800130)
    · Dim 20 déc · ENSEMBLE IRIS CHANTONS NOEL — description = titre (id 800115)
@@ -56,9 +55,9 @@ Ce fichier SIGNALE, il ne corrige rien. L'agent chercheur l'utilise pour enrichi
    · Dim 14 mar · REPECKAITE BRUCKNER WEBERN — description = titre (id 800147)
    · Mer 17 mar · CONCERT D ORGUE — description = titre (id 800148)
    · Jeu 18 mar · MUSIQUE SACREE — description = titre (id 800146)
+   · Jeu 18 mar · NOCTURNE ACOUSMATIQUE 2 — description = titre (id 800151)
    · Jeu 18 mar · NOCTURNE ACOUSMATIQUE 1 — description = titre (id 800152)
    · Ven 19 mar · VEPRES A LA VIERGE — description = titre (id 800153)
-   · Ven 19 mar · NOCTURNE ACOUSMATIQUE 2 — description = titre (id 800151)
    · Sam 20 mar · CARTE BLANCHE A L ACADEMIE — description = titre (id 800155)
    · Sam 20 mar · CONCERT AUX BOUGIES — description = titre (id 800154)
    · Jeu 25 mar · OR LUMIERE — description = titre (id 800156)
@@ -68,8 +67,8 @@ Ce fichier SIGNALE, il ne corrige rien. L'agent chercheur l'utilise pour enrichi
    · Dim 28 mar · MENDELSSOHN FAURE 1 — description = titre (id 800158)
    · Dim 28 mar · MENDELSSOHN FAURE 2 — description = titre (id 800161)
    · Dim 28 mar · CONCERT DE CLOTURE — description = titre (id 800162)
-   · Sam 17 avr · VOLLEY BALL EFB JOURNEE 19 ASS SPORTIVE DE MONACO VOLLEY MUL… — description = titre (id 800142)
    · Sam 17 avr · VOLLEY BALL 2MA JOURNEE 21 ASS SPORTIVE DE MONACO AIX UNIVER… — description = titre (id 800144)
+   · Sam 24 avr · VOLLEY BALL EFB JOURNEE 19 ASS SPORTIVE DE MONACO VOLLEY MUL… — description = titre (id 800142)
    · Sam 24 avr · VOLLEY BALL EFB JOURNEE 22 ASS SPORTIVE DE MONACO VOLLEY BAL… — description = titre (id 800145)
    · Ven 18 juin · GALA DE L ACADEMIE — description = titre (id 800163)
 
@@ -87,6 +86,6 @@ Ce fichier SIGNALE, il ne corrige rien. L'agent chercheur l'utilise pour enrichi
    · Sam 19 déc · NATIONALE 3 AS MONACO BASKET AL SAINT-PRIEST — Gymnase scolaire Louis-II (id 5041)
    · Dim 20 déc · ENSEMBLE IRIS CHANTONS NOEL — Agora - Maison Diocésaine (id 800115)
    · Dim 20 déc · CONCERT DE NOEL CARITATIF — Eglise du Sacré-Cœur (id 800116)
+   · Jeu 18 mar · NOCTURNE ACOUSMATIQUE 2 — Théâtre des Variétés (id 800151)
    · Jeu 18 mar · NOCTURNE ACOUSMATIQUE 1 — Théâtre des Variétés (id 800152)
-   · Ven 19 mar · NOCTURNE ACOUSMATIQUE 2 — Théâtre des Variétés (id 800151)
    · Ven 18 juin · GALA DE L ACADEMIE — Opéra Garnier Monte-Carlo (id 800163)
