@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T23:08:00.647Z",
+  "generatedAt": "2026-12-05T05:13:24.182Z",
   "events": [
     {
-      "date": "Ven 4 déc",
-      "iso": "2026-12-04",
+      "date": "Sam 5 déc",
+      "iso": "2026-12-05",
       "time": "En journée",
       "title": "LA PATINOIRE DU PORT HERCULE VILLAGE DE NOËL",
       "venue": "Quai Albert Ier",
@@ -11,8 +11,8 @@
       "emoji": "⛸️"
     },
     {
-      "date": "Ven 4 déc",
-      "iso": "2026-12-04",
+      "date": "Sam 5 déc",
+      "iso": "2026-12-05",
       "time": "11h00 — 22h30",
       "title": "VILLAGE DE NOËL LA FORÊT ENCHANTÉE PORT HERCULE",
       "venue": "Quai Albert Ier",
@@ -20,8 +20,8 @@
       "emoji": "🎄"
     },
     {
-      "date": "Ven 4 déc",
-      "iso": "2026-12-04",
+      "date": "Sam 5 déc",
+      "iso": "2026-12-05",
       "time": "09h00 — 18h00",
       "title": "MAGIES D'AILLEURS ANTHROPOLOGIE",
       "venue": "Musée d'Anthropologie Préhistorique",
@@ -29,8 +29,8 @@
       "emoji": "🦴"
     },
     {
-      "date": "Ven 4 déc",
-      "iso": "2026-12-04",
+      "date": "Sam 5 déc",
+      "iso": "2026-12-05",
       "time": "09h00 — 19h00",
       "title": "JARDIN EXOTIQUE ET GROTTE",
       "venue": "62 bd du Jardin Exotique",
@@ -38,17 +38,17 @@
       "emoji": "🌵"
     },
     {
-      "date": "Ven 4 déc",
-      "iso": "2026-12-04",
-      "time": "09h00 — 13h00",
-      "title": "ART AND SCENOGRAPHY SYMPOSIUM WHAT ENDURES AND WHAT IS FORGO…",
-      "venue": "Théâtre des Variétés",
+      "date": "Sam 5 déc",
+      "iso": "2026-12-05",
+      "time": "09h00 — 17h00",
+      "title": "RANDO SPI",
+      "venue": "Eglise Saint-Nicolas",
       "quarter": "Monaco",
       "emoji": "🎪"
     },
     {
-      "date": "Ven 4 déc",
-      "iso": "2026-12-04",
+      "date": "Sam 5 déc",
+      "iso": "2026-12-05",
       "time": "09h30 — 17h30",
       "title": "UN MARIAGE SOUS LES PROJECTEURS",
       "venue": "Institut Audiovisuel",
@@ -56,17 +56,17 @@
       "emoji": "🎬"
     },
     {
-      "date": "Ven 4 déc",
-      "iso": "2026-12-04",
-      "time": "10h00 — 19h00",
-      "title": "CHOKOLASHOW",
-      "venue": "Tunnel Riva",
-      "quarter": "Monaco",
-      "emoji": "💎"
+      "date": "Sam 5 déc",
+      "iso": "2026-12-05",
+      "time": "10h00 — 18h00",
+      "title": "MONACOPHIL",
+      "venue": "Centre de Conférences - One Monte-Carlo",
+      "quarter": "Monte-Carlo",
+      "emoji": "🎪"
     },
     {
-      "date": "Ven 4 déc",
-      "iso": "2026-12-04",
+      "date": "Sam 5 déc",
+      "iso": "2026-12-05",
       "time": "10h00",
       "title": "MUSÉES 6 OUVERTS À MONACO",
       "venue": "Musées de Monaco",
