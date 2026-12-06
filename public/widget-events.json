@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:43:13.588Z",
+  "generatedAt": "2026-12-06T05:14:41.796Z",
   "events": [
     {
       "date": "Sam 5 déc",
@@ -40,15 +40,6 @@
     {
       "date": "Sam 5 déc",
       "iso": "2026-12-05",
-      "time": "09h00 — 17h00",
-      "title": "RANDO SPI",
-      "venue": "Eglise Saint-Nicolas",
-      "quarter": "Monaco",
-      "emoji": "🎪"
-    },
-    {
-      "date": "Sam 5 déc",
-      "iso": "2026-12-05",
       "time": "09h30 — 17h30",
       "title": "UN MARIAGE SOUS LES PROJECTEURS",
       "venue": "Institut Audiovisuel",
@@ -58,20 +49,29 @@
     {
       "date": "Sam 5 déc",
       "iso": "2026-12-05",
-      "time": "10h00 — 18h00",
-      "title": "MONACOPHIL",
-      "venue": "Centre de Conférences - One Monte-Carlo",
-      "quarter": "Monte-Carlo",
-      "emoji": "🎪"
+      "time": "11h00 — 19h00",
+      "title": "LE JEU DE LA ROSE ET DU CARRÉ 8 FLAGS",
+      "venue": "Villa Paloma",
+      "quarter": "Monaco",
+      "emoji": "🚩"
     },
     {
       "date": "Sam 5 déc",
       "iso": "2026-12-05",
-      "time": "10h00",
-      "title": "MUSÉES 6 OUVERTS À MONACO",
-      "venue": "Musées de Monaco",
+      "time": "11h00 — 19h00",
+      "title": "VICTOR BRAUNER L'AVENTURE MAGIQUE",
+      "venue": "Villa Paloma",
       "quarter": "Monaco",
-      "emoji": "🏛️"
+      "emoji": "🖼️"
+    },
+    {
+      "date": "Dim 6 déc",
+      "iso": "2026-12-06",
+      "time": "9h30 → 18h30",
+      "title": "MESSE DIMANCHE",
+      "venue": "9 paroisses",
+      "quarter": "Monaco",
+      "emoji": "⛪"
     }
   ]
 }
