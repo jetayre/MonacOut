@@ -1,15 +1,15 @@
 LIENS MORTS DES FICHES MonacOut
-Contrôle du 2026-12-05 — 101 liens, 2261 fiches.
+Contrôle du 2026-12-06 — 101 liens, 2246 fiches.
 Un lien mort = « Réserver » ouvre une page vide. À remplacer par le site officiel
 du lieu (jamais un agrégateur, jamais un lien inventé — règle 16).
 
 ■ https://lillysclub.com/
    HTTP 404 — page inexistante — 6 fiche(s)
-     · [id 1702017] Sam 19 déc LILLY'S CLUB NIGHT — Lilly's Club
-     · [id 1702018] Sam 16 jan LILLY'S CLUB NIGHT — Lilly's Club
-     · [id 1702019] Sam 20 fév LILLY'S CLUB NIGHT — Lilly's Club
-     · [id 1702020] Sam 20 mar LILLY'S CLUB NIGHT — Lilly's Club
-     · [id 1702021] Sam 17 avr LILLY'S CLUB NIGHT — Lilly's Club
+     · [id 1706167] Sam 19 déc LILLY'S CLUB NIGHT — Lilly's Club
+     · [id 1706168] Sam 16 jan LILLY'S CLUB NIGHT — Lilly's Club
+     · [id 1706169] Sam 20 fév LILLY'S CLUB NIGHT — Lilly's Club
+     · [id 1706170] Sam 20 mar LILLY'S CLUB NIGHT — Lilly's Club
+     · [id 1706171] Sam 17 avr LILLY'S CLUB NIGHT — Lilly's Club
      … et 1 autre(s)
 
 ■ https://www.montecarlosbm.com/fr/hotel-monaco/monte-carlo-bay
