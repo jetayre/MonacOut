@@ -1,4 +1,4 @@
-PrinciPocket : 261 fiches scannées.
+PrinciPocket : 263 fiches scannées.
   = « Getting started with Android phone - Level 1 » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « The "wedding of the century" on television and film » [Jeu 10 déc 2026] — déjà couvert par une expo en cours au même lieu
   = « Getting Started with a Windows Computer - Level 1 » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
