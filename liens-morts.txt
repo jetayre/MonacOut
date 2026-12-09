@@ -1,17 +1,28 @@
 LIENS MORTS DES FICHES MonacOut
-Contrôle du 2026-12-09 — 102 liens, 2230 fiches.
+Contrôle du 2026-12-09 — 100 liens, 2228 fiches.
 Un lien mort = « Réserver » ouvre une page vide. À remplacer par le site officiel
 du lieu (jamais un agrégateur, jamais un lien inventé — règle 16).
-
-■ https://lillysclub.com/
-   HTTP 404 — page inexistante — 6 fiche(s)
-     · [id 1726896] Sam 19 déc LILLY'S CLUB NIGHT — Lilly's Club
-     · [id 1726897] Sam 16 jan LILLY'S CLUB NIGHT — Lilly's Club
-     · [id 1726898] Sam 20 fév LILLY'S CLUB NIGHT — Lilly's Club
-     · [id 1726899] Sam 20 mar LILLY'S CLUB NIGHT — Lilly's Club
-     · [id 1726900] Sam 17 avr LILLY'S CLUB NIGHT — Lilly's Club
-     … et 1 autre(s)
 
 ■ https://www.montecarlosbm.com/fr/hotel-monaco/monte-carlo-bay
    HTTP 404 — page inexistante — 1 fiche(s)
      · [id 800006] Sam 12 déc LE NOEL DES ANIMAUX — Monte-Carlo Bay Hotel & Resort
+
+■ INJOIGNABLES POUR LE MOMENT — probablement vivants, à revérifier
+   Soit l'hôte refuse les adresses de centres de données, soit son serveur est en
+   panne ou en maintenance (5xx). Ce n'est PAS une preuve de lien mort : la page
+   n'a pas pu être lue, c'est tout. Si la même adresse revient plusieurs jours de
+   suite, il faut aller voir.
+     · https://map.gouv.mc/ — UND_ERR_CONNECT_TIMEOUT — 1 fiche(s)
+     · https://www.fondationprincessecharlene.mc — UND_ERR_CONNECT_TIMEOUT — 1 fiche(s)
+     · https://monservicepublic.gouv.mc/en/themes/free-time/culture/institutions/variety-theatre — UND_ERR_CONNECT_TIMEOUT — 2 fiche(s)
+     · https://www.opera.mc/en/seasons/26-27/la-vie-parisienne — UND_ERR_CONNECT_TIMEOUT — 5 fiche(s)
+     · https://gouv.mc — UND_ERR_CONNECT_TIMEOUT — 1 fiche(s)
+     · https://www.stadelouis2.mc/en/sports-facilities/sports-hall — UND_ERR_CONNECT_TIMEOUT — 2 fiche(s)
+     · https://www.opera.mc/en/seasons/26-27/rigoletto — UND_ERR_CONNECT_TIMEOUT — 4 fiche(s)
+     · https://www.opera.mc/en/seasons/26-27/l-italiana-in-algeri — UND_ERR_CONNECT_TIMEOUT — 2 fiche(s)
+     · https://www.opera.mc/en/seasons/26-27/fidelio — UND_ERR_CONNECT_TIMEOUT — 1 fiche(s)
+     · https://www.opera.mc/en/seasons/26-27/cecilia-bartoli-franco-fagioli — UND_ERR_CONNECT_TIMEOUT — 1 fiche(s)
+     · https://www.opera.mc/en/seasons/26-27/asmik-grigorian — UND_ERR_CONNECT_TIMEOUT — 1 fiche(s)
+     · https://www.opera.mc/ — UND_ERR_CONNECT_TIMEOUT — 3 fiche(s)
+     · https://www.opera.mc/en/seasons/26-27/siegfried — UND_ERR_CONNECT_TIMEOUT — 4 fiche(s)
+     · https://www.opera.mc/en/seasons/26-27/il-ritorno-d-ulisse-in-patria — UND_ERR_CONNECT_TIMEOUT — 1 fiche(s)
