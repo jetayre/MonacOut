@@ -2929,7 +2929,7 @@
  },
  "/en/events/622e6bf899602431e9bed4f9460521c6-Celebration-Ordre-de-Malte-Monegasque": {
   "vuLe": "2026-10-19",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "Celebration Ordre de Malte Monegasque",
   "majLe": "2026-12-10"
  },
@@ -2953,7 +2953,7 @@
  },
  "/en/events/00aeb7734cdf3f4d968119296a0a7194-Celebration-Ordre-de-Malte-Monegasque": {
   "vuLe": "2026-10-19",
-  "etat": "importe",
+  "etat": "deja",
   "detail": "Celebration Ordre de Malte Monegasque",
   "majLe": "2026-12-10"
  },
@@ -3001,7 +3001,7 @@
  },
  "/en/events/1d7185b288c693abcddc54dd0dade5c4-Gala-de-l-Academie": {
   "vuLe": "2026-10-19",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "Gala de l Academie",
   "majLe": "2026-12-10"
  },
@@ -3907,7 +3907,7 @@
  },
  "/en/events/b7e24e2a642db397f359a73d64a87626-ECHANGES-AUTOUR-DE-LA-PARENTALITE-DISCUTONS-EN": {
   "vuLe": "2026-11-27",
-  "etat": "importe",
+  "etat": "deja",
   "detail": "ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN",
   "majLe": "2026-12-10"
  },
@@ -3937,7 +3937,7 @@
  },
  "/en/events/219f78d3d77c6892ac5cda98b7b9e123-ECHANGES-AUTOUR-DE-LA-PARENTALITE-DISCUTONS-EN": {
   "vuLe": "2026-11-27",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN",
   "majLe": "2026-12-10"
  },
@@ -4105,7 +4105,7 @@
  },
  "/en/events/6405b62d2b4a4a40621065deb39f8bce-NOCTURNE-ACOUSMATIQUE-2": {
   "vuLe": "2026-11-27",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "NOCTURNE ACOUSMATIQUE 2",
   "majLe": "2026-12-10"
  },
@@ -4227,6 +4227,12 @@
   "vuLe": "2026-12-09",
   "etat": "deja",
   "detail": "THE ILIAD",
+  "majLe": "2026-12-10"
+ },
+ "/en/events/1e749b53d7429ec25bf0bd75f0f2c0d9-SAINT-EXUPERY-COMMANDER-OF-THE-BIRDS": {
+  "vuLe": "2026-12-10",
+  "etat": "deja",
+  "detail": "SAINT EXUPERY COMMANDER OF THE BIRDS",
   "majLe": "2026-12-10"
  }
 }
