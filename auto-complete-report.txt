@@ -1,24 +1,21 @@
-PrinciPocket : 258 fiches scannées.
-  = « The "wedding of the century" on television and film » [Jeu 10 déc 2026] — déjà couvert par une expo en cours au même lieu
-  = « Getting Started with a Windows Computer - Level 1 » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
-  SKIP « THE OTHER » [Dim 13 déc 2026] — heure inconnue
+PrinciPocket : 253 fiches scannées.
   SKIP « Bal de Noël 2026 » [Ven 11 déc 2026] — heure inconnue
   = « Apprendre à reconnaitre les arnaques en ligne » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Children's workshops, storytelling for ages 3 to 5 » [Sam 12 déc 2026] — une fiche existe déjà à ce lieu ce jour-là (nom écrit autrement)
   = « Getting Started with a Mac Computer - Level 1 » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
+  SKIP « THE OTHER » [Dim 13 déc 2026] — heure inconnue
   = « Getting started with iPhone - Level 2 » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
-  SKIP « Patinoire de Monaco » [Dim 7 mar 2027] — heure inconnue
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « ChatGPT: Discover the World of Artificial Intelligence » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
+  SKIP « Patinoire de Monaco » [Dim 7 mar 2027] — heure inconnue
   = « Children's workshops, storytelling for ages 3 to 5 » [Sam 19 déc 2026] — une fiche existe déjà à ce lieu ce jour-là (nom écrit autrement)
   = « Getting started with the Apple TV » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Youth workshops: mural painting for ages 10 to 14 » [Mer 23 déc 2026] — une fiche existe déjà à ce lieu ce jour-là (nom écrit autrement)
   = « Youth workshops: mural painting for ages 6 to 9 » [Mer 23 déc 2026] — une fiche existe déjà à ce lieu ce jour-là (nom écrit autrement)
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
-  SKIP « Tant qu’un cœur bat… De la mort imminente à la greffe d’un cœur » [Mer 16 déc 2026] — heure inconnue
-  SKIP « Résonance festival 2026 » [Jeu 10 déc 2026] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://www.festivalresonance.com/ https://www.fcfrealestate.com https://www.montecarlomultimedia.com
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
+  SKIP « Tant qu’un cœur bat… De la mort imminente à la greffe d’un cœur » [Mer 16 déc 2026] — heure inconnue
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Getting started with Monaco Telecom TV » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   SKIP « Les ateliers CycloShow » [Sam 9 jan 2027] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/les-ateliers-cycloshow-3 https://www.fcfrealestate.com https://www.montecarlomultimedia.com
