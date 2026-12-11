@@ -703,7 +703,7 @@
  },
  "/en/events/de329460f0be86004dc89fe439035085-Musical-Happy-Hour": {
   "vuLe": "2026-08-11",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "Musical Happy Hour",
   "majLe": "2026-12-11"
  },
@@ -2365,7 +2365,7 @@
  },
  "/en/events/0bbbb19b9309bf8d3f39a326de97002a-La-Megere-apprivoisee": {
   "vuLe": "2026-09-22",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "La Megere apprivoisee",
   "majLe": "2026-12-11"
  },
@@ -2929,7 +2929,7 @@
  },
  "/en/events/622e6bf899602431e9bed4f9460521c6-Celebration-Ordre-de-Malte-Monegasque": {
   "vuLe": "2026-10-19",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "Celebration Ordre de Malte Monegasque",
   "majLe": "2026-12-11"
  },
@@ -2953,7 +2953,7 @@
  },
  "/en/events/00aeb7734cdf3f4d968119296a0a7194-Celebration-Ordre-de-Malte-Monegasque": {
   "vuLe": "2026-10-19",
-  "etat": "importe",
+  "etat": "deja",
   "detail": "Celebration Ordre de Malte Monegasque",
   "majLe": "2026-12-11"
  },
@@ -2995,7 +2995,7 @@
  },
  "/en/events/f139a15dfffaba6f327adcbaf6d85d60-Gala-de-l-Academie": {
   "vuLe": "2026-10-19",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "Gala de l Academie",
   "majLe": "2026-12-11"
  },
@@ -3907,7 +3907,7 @@
  },
  "/en/events/b7e24e2a642db397f359a73d64a87626-ECHANGES-AUTOUR-DE-LA-PARENTALITE-DISCUTONS-EN": {
   "vuLe": "2026-11-27",
-  "etat": "importe",
+  "etat": "deja",
   "detail": "ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN",
   "majLe": "2026-12-11"
  },
@@ -4105,7 +4105,7 @@
  },
  "/en/events/6405b62d2b4a4a40621065deb39f8bce-NOCTURNE-ACOUSMATIQUE-2": {
   "vuLe": "2026-11-27",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "NOCTURNE ACOUSMATIQUE 2",
   "majLe": "2026-12-11"
  },
@@ -4233,6 +4233,12 @@
   "vuLe": "2026-12-10",
   "etat": "deja",
   "detail": "SAINT EXUPERY COMMANDER OF THE BIRDS",
+  "majLe": "2026-12-11"
+ },
+ "/en/events/c8795566832ef359ddffd315e5a2ecdf-MOZART-The-Final-Journey-to-Paris": {
+  "vuLe": "2026-12-11",
+  "etat": "deja",
+  "detail": "MOZART The Final Journey to Paris",
   "majLe": "2026-12-11"
  }
 }
