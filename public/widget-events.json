@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:05:39.154Z",
+  "generatedAt": "2026-12-11T05:14:27.316Z",
   "events": [
     {
       "date": "Jeu 10 déc",
@@ -20,8 +20,8 @@
       "emoji": "🎄"
     },
     {
-      "date": "Jeu 10 déc",
-      "iso": "2026-12-10",
+      "date": "Ven 11 déc",
+      "iso": "2026-12-11",
       "time": "09h00 — 17h00",
       "title": "SPORTSBOAT WINTER SERIES ACTE II",
       "venue": "Port Hercule",
@@ -58,20 +58,20 @@
     {
       "date": "Jeu 10 déc",
       "iso": "2026-12-10",
-      "time": "10h00",
-      "title": "MUSÉES 6 OUVERTS À MONACO",
-      "venue": "Musées de Monaco",
-      "quarter": "Monaco",
-      "emoji": "🏛️"
-    },
-    {
-      "date": "Jeu 10 déc",
-      "iso": "2026-12-10",
       "time": "11h00 — 19h00",
       "title": "LE JEU DE LA ROSE ET DU CARRÉ 8 FLAGS",
       "venue": "Villa Paloma",
       "quarter": "Monaco",
       "emoji": "🚩"
+    },
+    {
+      "date": "Jeu 10 déc",
+      "iso": "2026-12-10",
+      "time": "11h00 — 19h00",
+      "title": "VICTOR BRAUNER L'AVENTURE MAGIQUE",
+      "venue": "Villa Paloma",
+      "quarter": "Monaco",
+      "emoji": "🖼️"
     }
   ]
 }
