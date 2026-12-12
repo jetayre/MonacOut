@@ -1,5 +1,5 @@
-CE QUI ATTEND UNE RÉPONSE — 2026-12-11
-18 dossiers · 1 à rouvrir · 3 injoignable(s)
+CE QUI ATTEND UNE RÉPONSE — 2026-12-12
+18 dossiers · 1 à rouvrir · 4 injoignable(s)
 
 🚨 Ce rapport ne publie RIEN. « À rouvrir » veut dire « va regarder »,
    jamais « c'est bon » : un signe n'est pas une preuve.
@@ -11,7 +11,7 @@ CE QUI ATTEND UNE RÉPONSE — 2026-12-11
    rouvrir si : Une date de séance à venir apparaît sur le site.
    ⚠️ RÈGLE 15 : leur 3e lieu, COMBO, est à BEAUSOLEIL. Ne reprendre que Déli Robuchon et Eeny Meeny.
 
-·  inchangé
+⚠️  INJOIGNABLE (fetch failed) — ce n'est PAS une réponse négative
    Aritual — dates de sessions
    https://aritual.fr/
    état connu : « Dates, prix et adresse de la prochaine session à consulter » — rien de daté.
