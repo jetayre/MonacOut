@@ -1,8 +1,19 @@
 LIENS MORTS DES FICHES MonacOut
-Contrôle du 2026-12-11 — 97 liens, 2198 fiches.
+Contrôle du 2026-12-12 — 96 liens, 2185 fiches.
 Un lien mort = « Réserver » ouvre une page vide. À remplacer par le site officiel
 du lieu (jamais un agrégateur, jamais un lien inventé — règle 16).
 
 ■ https://www.montecarlosbm.com/fr/hotel-monaco/monte-carlo-bay
    HTTP 404 — page inexistante — 1 fiche(s)
      · [id 800006] Sam 12 déc LE NOEL DES ANIMAUX — Monte-Carlo Bay Hotel & Resort
+
+■ INJOIGNABLES POUR LE MOMENT — probablement vivants, à revérifier
+   Soit l'hôte refuse les adresses de centres de données, soit son serveur est en
+   panne ou en maintenance (5xx). Ce n'est PAS une preuve de lien mort : la page
+   n'a pas pu être lue, c'est tout. Si la même adresse revient plusieurs jours de
+   suite, il faut aller voir.
+     · https://aritual.fr/sessions/ — ETIMEDOUT — 1 fiche(s)
+     · https://www.montecarlobridgeclub.com — ETIMEDOUT — 29 fiche(s)
+     · https://www.espace22.mc/ — HTTP 503 — serveur momentanément indisponible — 2 fiche(s)
+     · https://aritual.fr/ — ETIMEDOUT — 2 fiche(s)
+     · https://yume.mc/ — UND_ERR_CONNECT_TIMEOUT — 1 fiche(s)
