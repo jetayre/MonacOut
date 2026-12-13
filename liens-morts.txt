@@ -1,8 +1,6 @@
 LIENS MORTS DES FICHES MonacOut
-Contrôle du 2026-12-12 — 95 liens, 2183 fiches.
+Contrôle du 2026-12-13 — 91 liens, 2165 fiches.
 Un lien mort = « Réserver » ouvre une page vide. À remplacer par le site officiel
 du lieu (jamais un agrégateur, jamais un lien inventé — règle 16).
 
-■ https://www.montecarlosbm.com/fr/hotel-monaco/monte-carlo-bay
-   HTTP 404 — page inexistante — 1 fiche(s)
-     · [id 800006] Sam 12 déc LE NOEL DES ANIMAUX — Monte-Carlo Bay Hotel & Resort
+✅ Aucun lien mort.
