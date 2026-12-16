@@ -1,4 +1,4 @@
-PrinciPocket : 233 fiches scannées.
+PrinciPocket : 228 fiches scannées.
   = « Getting started with iPhone - Level 2 » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « ChatGPT: Discover the World of Artificial Intelligence » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
