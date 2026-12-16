@@ -2347,7 +2347,7 @@
  },
  "/en/events/75f66a77327cb8d777cbdbd84c47bfbd-La-Megere-apprivoisee": {
   "vuLe": "2026-09-22",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "La Megere apprivoisee",
   "majLe": "2026-12-16"
  },
@@ -2371,7 +2371,7 @@
  },
  "/en/events/bdc94294740c18f2a074ace955a11a55-See-you-and-Violin-concerto": {
   "vuLe": "2026-09-22",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "See you and Violin concerto",
   "majLe": "2026-12-16"
  },
@@ -2413,7 +2413,7 @@
  },
  "/en/events/ca4a543a41b221b371d964285a1ad519-Cendrillon": {
   "vuLe": "2026-09-22",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "Cendrillon",
   "majLe": "2026-12-16"
  },
@@ -2953,7 +2953,7 @@
  },
  "/en/events/00aeb7734cdf3f4d968119296a0a7194-Celebration-Ordre-de-Malte-Monegasque": {
   "vuLe": "2026-10-19",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "Celebration Ordre de Malte Monegasque",
   "majLe": "2026-12-16"
  },
@@ -3001,7 +3001,7 @@
  },
  "/en/events/1d7185b288c693abcddc54dd0dade5c4-Gala-de-l-Academie": {
   "vuLe": "2026-10-19",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "Gala de l Academie",
   "majLe": "2026-12-16"
  },
