@@ -1,9 +1,8 @@
 REPRISE INTÉGRALE PRINCIPOCKET — 2026-12-17
-226 événements lus · 6 importés (6 fiches) · 198 déjà présents
+231 événements lus · 5 importés (5 fiches) · 199 déjà présents
 
 ■ IMPORTÉS
    + Celebration Ordre de Malte Monegasque — Eglise Saint-Charles (1 jour(s))
-   + NOCTURNE ACOUSMATIQUE 2 — Théâtre des Variétés (1 jour(s))
    + Gala de l Academie — Opéra Garnier Monte-Carlo (1 jour(s))
    + La Megere apprivoisee — Opéra Garnier Monte-Carlo (1 jour(s))
    + See you and Violin concerto — Opéra Garnier Monte-Carlo (1 jour(s))
@@ -23,6 +22,13 @@ REPRISE INTÉGRALE PRINCIPOCKET — 2026-12-17
    · Ligue 1 AS MONACO FC LORIENT — 29 septembre 2026 — DÉJÀ DANS L APP (fiche 800051, « LIGUE 1 AS MONACO FC LORIENT », Stade Louis II, sam 1 mai 2027). Date confirmée sur le calendrier officiel asmonaco.com/LFP. PrinciPocket ne publie pas l horaire, le rapprochement auto échoue mais le match est présent. Ne pas réimporter (doublon).
    · Ligue 1 AS MONACO Paris FC — 29 septembre 2026 — DÉJÀ DANS L APP (fiche 800050, « LIGUE 1 AS MONACO PARIS FC », Stade Louis II, dim 16 mai 2027). Match domicile de la saison 2026-2027 (Paris FC promu en Ligue 1). PrinciPocket ne publie pas l horaire, le rapprochement auto échoue mais le match est présent. Ne pas réimporter (doublon).
    · Ligue 1 AS MONACO ESTAC Troyes — 29 septembre 2026 — DÉJÀ DANS L APP (fiche 800052, « LIGUE 1 AS MONACO ESTAC TROYES », Stade Louis II, sam 29 mai 2027). Date confirmée sur le calendrier officiel asmonaco.com/LFP. PrinciPocket ne publie pas l horaire, le rapprochement auto échoue mais le match est présent. Ne pas réimporter (doublon).
+
+■ ⚠️ HORS DE MONACO — écartés d'office (règle 15)
+   ! Rugby Federale 1 Journee 14 AS Monaco Rugby C O Berre XV — Stade Prince Héréditaire Jacques - Complexe du Devens · Complexe du Devens, 06240 Beausoleil, France
+   ! Rugby Federale 1 Journee 16 AS Monaco Rugby S C Mazamet — Stade Prince Héréditaire Jacques - Complexe du Devens · Complexe du Devens, 06240 Beausoleil, France
+   ! Rugby Federale 1 Journee 18 AS Monaco Rugby Sor Agout XV — Stade Prince Héréditaire Jacques - Complexe du Devens · Complexe du Devens, 06240 Beausoleil, France
+   ! Rugby Federale 1 Journee 20 AS Monaco Rugby Rugby Club Mediterranee Palavas — Stade Prince Héréditaire Jacques - Complexe du Devens · Complexe du Devens, 06240 Beausoleil, France
+   ! Rugby Federale 1 Journee 22 AS Monaco Rugby XV Du Coudon Federale 1 — Stade Prince Héréditaire Jacques - Complexe du Devens · Complexe du Devens, 06240 Beausoleil, France
 
 ■ 🚨 ÉCARTÉS DEPUIS PLUS DE 3 JOURS — demandent une décision humaine
    ! vu le 2026-11-27 · heure non publiée et catégorie SPECTACLE en exige une
