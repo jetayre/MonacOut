@@ -1,6 +1,15 @@
 LIENS MORTS DES FICHES MonacOut
-Contrôle du 2026-12-17 — 82 liens, 2121 fiches.
+Contrôle du 2026-12-17 — 81 liens, 2119 fiches.
 Un lien mort = « Réserver » ouvre une page vide. À remplacer par le site officiel
 du lieu (jamais un agrégateur, jamais un lien inventé — règle 16).
 
 ✅ Aucun lien mort.
+
+■ INJOIGNABLES POUR LE MOMENT — probablement vivants, à revérifier
+   Soit l'hôte refuse les adresses de centres de données, soit son serveur est en
+   panne ou en maintenance (5xx). Ce n'est PAS une preuve de lien mort : la page
+   n'a pas pu être lue, c'est tout. Si la même adresse revient plusieurs jours de
+   suite, il faut aller voir.
+     · https://monservicepublic.gouv.mc/en/themes/free-time/culture/institutions/variety-theatre — HTTP 503 — serveur momentanément indisponible — 1 fiche(s)
+     · https://gouv.mc — HTTP 503 — serveur momentanément indisponible — 1 fiche(s)
+     · https://www.stadelouis2.mc/en/sports-facilities/sports-hall — ERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE — 2 fiche(s)
