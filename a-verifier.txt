@@ -1,5 +1,5 @@
 CE QUI ATTEND UNE RÉPONSE — 2026-12-18
-18 dossiers · 1 à rouvrir · 3 injoignable(s)
+18 dossiers · 1 à rouvrir · 4 injoignable(s)
 
 🚨 Ce rapport ne publie RIEN. « À rouvrir » veut dire « va regarder »,
    jamais « c'est bon » : un signe n'est pas une preuve.
@@ -11,14 +11,14 @@ CE QUI ATTEND UNE RÉPONSE — 2026-12-18
    rouvrir si : Une date de séance à venir apparaît sur le site.
    ⚠️ RÈGLE 15 : leur 3e lieu, COMBO, est à BEAUSOLEIL. Ne reprendre que Déli Robuchon et Eeny Meeny.
 
-⚠️  INJOIGNABLE (fetch failed) — ce n'est PAS une réponse négative
+·  inchangé
    Aritual — dates de sessions
    https://aritual.fr/
    état connu : « Dates, prix et adresse de la prochaine session à consulter » — rien de daté.
    rouvrir si : Une session datée apparaît.
    Déjà présent comme adresse dans l'annuaire BIEN-ÊTRE : ne pas créer de doublon de lieu.
 
-·  inchangé
+⚠️  INJOIGNABLE (HTTP 403) — ce n'est PAS une réponse négative
    Ateliers chocolat & boulangerie — Monte-Carlo SBM
    https://www.montecarlosbm.com/fr
    état connu : Introuvable sur montecarlosbm.com le 1er nov 2026, y compris au navigateur.
@@ -26,7 +26,7 @@ CE QUI ATTEND UNE RÉPONSE — 2026-12-18
    Même publié, ce n'est PAS une fiche datée : « sur demande », 5 à 8 personnes, 15 jours à l'avance.
    ☎️  Un appel au +377 98 06 71 71 tranche en deux minutes.
 
-·  inchangé
+⚠️  INJOIGNABLE (HTTP 403) — ce n'est PAS une réponse négative
    Bal de la Rose 2027 — date officielle
    https://www.montecarlosbm.com/fr/agenda/bal-de-la-rose
    état connu : La SBM n'a pas publié la date 2027. Le « 20 mars » vient du Club Suisse, un tiers.
