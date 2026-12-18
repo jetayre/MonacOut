@@ -1,6 +1,17 @@
-DOUBLONS PROBABLES — 2026-11-23
+DOUBLONS PROBABLES — 2026-12-18
 Même jour, même heure, mêmes mots porteurs dans le titre — même si le
 libellé du lieu diffère. Ce contrôle NE SUPPRIME RIEN : deux fiches le
 même soir sont parfois deux vrais événements. À trancher à la main.
 
-Aucun.
+■ Jeu 18 mar 2027 22h00 — 23h20
+     800151  NOCTURNE ACOUSMATIQUE 2                      Théâtre des Variétés
+     800152  NOCTURNE ACOUSMATIQUE 1                      Théâtre des Variétés
+   mots communs : ACOUSMATIQUE, NOCTURNE
+
+■ Sam 24 avr 2027 18h00
+     800142  VOLLEY BALL EFB JOURNEE 19 ASS SPORTIVE DE   Stade des Moneghetti
+     800145  VOLLEY BALL EFB JOURNEE 22 ASS SPORTIVE DE   Stade des Moneghetti
+   mots communs : ASS, BALL, EFB, JOURNEE, SPORTIVE, VOLLEY
+
+
+2 paire(s).

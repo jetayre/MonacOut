@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:28:20.150Z",
+  "generatedAt": "2026-12-18T05:07:14.885Z",
   "events": [
     {
       "date": "Jeu 17 déc",
@@ -40,24 +40,6 @@
     {
       "date": "Jeu 17 déc",
       "iso": "2026-12-17",
-      "time": "10h00 — 17h00",
-      "title": "EXHIBITIONS OF SCULPTURES BRONZE AND TERRACOTTA PAINTINGS AN…",
-      "venue": "Espace 22",
-      "quarter": "Monaco",
-      "emoji": "🖼️"
-    },
-    {
-      "date": "Jeu 17 déc",
-      "iso": "2026-12-17",
-      "time": "10h00",
-      "title": "MUSÉES 6 OUVERTS À MONACO",
-      "venue": "Musées de Monaco",
-      "quarter": "Monaco",
-      "emoji": "🏛️"
-    },
-    {
-      "date": "Jeu 17 déc",
-      "iso": "2026-12-17",
       "time": "11h00 — 19h00",
       "title": "LE JEU DE LA ROSE ET DU CARRÉ 8 FLAGS",
       "venue": "Villa Paloma",
@@ -72,6 +54,24 @@
       "venue": "Villa Paloma",
       "quarter": "Monaco",
       "emoji": "🖼️"
+    },
+    {
+      "date": "Jeu 17 déc",
+      "iso": "2026-12-17",
+      "time": "En journée",
+      "title": "WELLNESS BARS 5 ADRESSES À MONACO",
+      "venue": "Jus, matcha & bowls",
+      "quarter": "Monaco",
+      "emoji": "🥤"
+    },
+    {
+      "date": "Jeu 17 déc",
+      "iso": "2026-12-17",
+      "time": "18h00 — 20h30",
+      "title": "BREATHWORK MÉDITATION MC DANCE MONACO",
+      "venue": "MC Dance Monaco",
+      "quarter": "Monaco",
+      "emoji": "🌬️"
     }
   ]
 }
