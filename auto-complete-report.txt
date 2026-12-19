@@ -1,5 +1,4 @@
-PrinciPocket : 222 fiches scannées.
-  = « ChatGPT: Discover the World of Artificial Intelligence » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
+PrinciPocket : 221 fiches scannées.
   = « Children's workshops, storytelling for ages 3 to 5 » [Sam 19 déc 2026] — une fiche existe déjà à ce lieu ce jour-là (nom écrit autrement)
   = « Getting started with the Apple TV » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Youth workshops: mural painting for ages 10 to 14 » [Mer 23 déc 2026] — une fiche existe déjà à ce lieu ce jour-là (nom écrit autrement)
@@ -12,9 +11,9 @@ PrinciPocket : 222 fiches scannées.
   SKIP « Patinoire de Monaco » [Dim 7 mar 2027] — heure inconnue
   SKIP « Les ateliers CycloShow » [Sam 9 jan 2027] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/les-ateliers-cycloshow-3 https://www.fcfrealestate.com https://www.montecarlomultimedia.com
   SKIP « THE ILIAD » [Dim 17 jan 2027] — heure inconnue
+  = « HIP-HOP, EST-CE BIEN SERIEUX ? » [Sam 6 mar 2027] — déjà couvert par une expo en cours au même lieu
   ~ « Exhibition: Memory of places » [Dim 24 jan 2027] — heure non publiée → « En journée »
   = « Exhibition: Memory of places » [Dim 24 jan 2027] — une fiche existe déjà à ce lieu ce jour-là (nom écrit autrement)
-  = « HIP-HOP, EST-CE BIEN SERIEUX ? » [Sam 6 mar 2027] — déjà couvert par une expo en cours au même lieu
   = « JAZZ IMPRESSIONS » [Dim 21 mar 2027] — déjà couvert par une expo en cours au même lieu
   ~ « A Wedding in the Spotlight. Rainier III and Grace Kelly. 12–19 April 1956 » [Ven 26 fév 2027] — heure non publiée → « En journée »
   = « A Wedding in the Spotlight. Rainier III and Grace Kelly. 12–19 April 1956 » [Ven 26 fév 2027] — déjà couvert par une expo en cours au même lieu
