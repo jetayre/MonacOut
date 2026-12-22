@@ -1,6 +1,15 @@
 LIENS MORTS DES FICHES MonacOut
-Contrôle du 2026-12-22 — 80 liens, 2073 fiches.
+Contrôle du 2026-12-22 — 81 liens, 2095 fiches.
 Un lien mort = « Réserver » ouvre une page vide. À remplacer par le site officiel
 du lieu (jamais un agrégateur, jamais un lien inventé — règle 16).
 
 ✅ Aucun lien mort.
+
+■ INJOIGNABLES POUR LE MOMENT — probablement vivants, à revérifier
+   Soit l'hôte refuse les adresses de centres de données, soit son serveur est en
+   panne ou en maintenance (5xx). Ce n'est PAS une preuve de lien mort : la page
+   n'a pas pu être lue, c'est tout. Si la même adresse revient plusieurs jours de
+   suite, il faut aller voir.
+     · https://www.montecarlobridgeclub.com — ETIMEDOUT — 25 fiche(s)
+     · https://aritual.fr/ — ETIMEDOUT — 1 fiche(s)
+     · https://yume.mc/ — UND_ERR_CONNECT_TIMEOUT — 1 fiche(s)
