@@ -1,16 +1,41 @@
 REPRISE INTÉGRALE PRINCIPOCKET — 2026-12-22
-216 événements lus · 6 importés (6 fiches) · 183 déjà présents
+251 événements lus · 27 importés (27 fiches) · 193 déjà présents
 
 ■ IMPORTÉS
+   + Ateliers des Vacances de Noel — Parc Princesse Antoinette (1 jour(s))
+   + Les Vacances de Monsieur Hulot de Jacques Tati — Théâtre des Variétés (1 jour(s))
+   + Les jeudis de l Agora — Agora - Maison Diocésaine (1 jour(s))
+   + Les jeudis de l Agora — Agora - Maison Diocésaine (1 jour(s))
+   + ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN — Crèche de Monaco-Ville (1 jour(s))
+   + ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN — Crèche de Monaco-Ville (1 jour(s))
+   + RANDO SPI — Eglise Saint-Nicolas (1 jour(s))
+   + ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN — Crèche de Monaco-Ville (1 jour(s))
+   + ATELIER DE PSYCHOMOTRICITE — Crèche de Monaco-Ville (1 jour(s))
+   + Drama 1882 de Wael Shawky — Théâtre des Variétés (1 jour(s))
+   + Grand concert de la Sainte Devote 2000 bougies a la cathedrale — Cathédrale Notre-Dame-Immaculée de Monaco (1 jour(s))
+   + Celebration oecumenique au Cirque — Chapiteau de Fontvielle (1 jour(s))
+   + Musical Happy Hour — Auditorium Rainier III (1 jour(s))
+   + Les jeudis de l Agora — Agora - Maison Diocésaine (1 jour(s))
+   + ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN — Crèche de Monaco-Ville (1 jour(s))
+   + L Agent secret de Kleber Mendonca Filho — Théâtre des Variétés (1 jour(s))
    + Celebration Ordre de Malte Monegasque — Eglise Saint-Charles (1 jour(s))
-   + NOCTURNE ACOUSMATIQUE 2 — Théâtre des Variétés (1 jour(s))
+   + Espoir d Andre Malraux — Théâtre des Variétés (1 jour(s))
+   + Mon Oncle de Jacques Tati — Théâtre des Variétés (1 jour(s))
+   + Monte Carlo Spring Arts Festival 43rd edition — Académie Rainier III (1 jour(s))
+   + Nos Soleils Carla Simon — Théâtre des Variétés (1 jour(s))
+   + Ariol s Show — Médiathèque Caroline (1 jour(s))
+   + Les Tueurs de Robert Siodmak — Théâtre des Variétés (1 jour(s))
    + Gala de l Academie — Opéra Garnier Monte-Carlo (1 jour(s))
    + La Megere apprivoisee — Opéra Garnier Monte-Carlo (1 jour(s))
-   + Cendrillon — Opéra Garnier Monte-Carlo (1 jour(s))
    + See you and Violin concerto — Opéra Garnier Monte-Carlo (1 jour(s))
+   + Cendrillon — Opéra Garnier Monte-Carlo (1 jour(s))
 
 ■ SANS LIEU EXPLOITABLE — non importés, à compléter à la main
    ? 9 jan 2027 · Les ateliers CycloShow
+   ? 16 jan 2027 · GUIDE DE SURVIE a l usage des parents
+   ? 23 jan 2027 · GUIDE DE SURVIE a l usage des parents
+   ? 30 jan 2027 · GUIDE DE SURVIE a l usage des parents
+   ? 6 fév 2027 · GUIDE DE SURVIE a l usage des parents
 
 ■ ✔️ DÉCISIONS DÉJÀ PRISES — laissées de côté sciemment
    · THURSDAY LIVE SESSIONS THE SPITFIRES — DÉJÀ DANS L'APP (fiche 4853, mer 13 jan 2027, 18h30, Espace Indigo, Grimaldi Forum). Les Thursday Live Sessions sont GRATUITES sur réservation au +377 9999 3000 : apéro-mix 18h30, concert 20h30. PrinciPocket ne publie pas l'horaire, donc le rapprochement automatique échoue — mais la séance est bien là. Ne pas réimporter.
@@ -32,5 +57,7 @@ REPRISE INTÉGRALE PRINCIPOCKET — 2026-12-22
    ! Rugby Federale 1 Journee 22 AS Monaco Rugby XV Du Coudon Federale 1 — Stade Prince Héréditaire Jacques - Complexe du Devens · Complexe du Devens, 06240 Beausoleil, France
 
 ■ 🚨 ÉCARTÉS DEPUIS PLUS DE 3 JOURS — demandent une décision humaine
+   ! vu le 2026-11-27 · heure non publiée et catégorie CONCERT en exige une
+     https://www.principocket.com/en/events/15cb1457211f5aef39458950757345a3-CONCERT-DE-CLOTURE
    ! vu le 2026-11-27 · heure non publiée et catégorie SPECTACLE en exige une
      https://www.principocket.com/en/events/50d640e52677275f0818e10e978c43bb-JMJ-2027-a-Seoul

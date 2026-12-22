@@ -1,20 +1,34 @@
-PrinciPocket : 211 fiches scannées.
+PrinciPocket : 246 fiches scannées.
   = « Youth workshops: mural painting for ages 10 to 14 » [Mer 23 déc 2026] — une fiche existe déjà à ce lieu ce jour-là (nom écrit autrement)
   = « Youth workshops: mural painting for ages 6 to 9 » [Mer 23 déc 2026] — une fiche existe déjà à ce lieu ce jour-là (nom écrit autrement)
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
+  = « Spectacle « Le Cirque des Pôles » » [Dim 27 déc 2026] — déjà couvert par une expo en cours au même lieu
+  ~ « Monday at the archives: November programme B » [Lun 28 déc 2026] — heure non publiée → « En journée »
+  = « Monday at the archives: November programme B » [Lun 28 déc 2026] — déjà couvert par une expo en cours au même lieu
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
+  = « Understanding digital identity with Mconnect » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Getting started with Monaco Telecom TV » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
+  = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   SKIP « Les ateliers CycloShow » [Sam 9 jan 2027] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/les-ateliers-cycloshow-3 https://www.fcfrealestate.com https://www.montecarlomultimedia.com
   SKIP « Patinoire de Monaco » [Dim 7 mar 2027] — heure inconnue
   SKIP « THE ILIAD » [Dim 17 jan 2027] — heure inconnue
+  SKIP « GUIDE DE SURVIE à l'usage des parents » [Sam 16 jan 2027] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/guide-de-survie-a-lusage-des-parents-2 https://www.fcfrealestate.com https://www.montecarlomultimedia.com
+  SKIP « GUIDE DE SURVIE à l'usage des parents » [Sam 23 jan 2027] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/guide-de-survie-a-lusage-des-parents-3 https://www.fcfrealestate.com https://www.montecarlomultimedia.com
+  = « The man with the golden arm, by Otto Preminger » [Jeu 28 jan 2027] — déjà couvert par une expo en cours au même lieu
+  SKIP « GUIDE DE SURVIE à l'usage des parents » [Sam 30 jan 2027] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/guide-de-survie-a-lusage-des-parents-4 https://www.fcfrealestate.com https://www.montecarlomultimedia.com
+  SKIP « GUIDE DE SURVIE à l'usage des parents » [Sam 6 fév 2027] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/guide-de-survie-a-lusage-des-parents-5 https://www.fcfrealestate.com https://www.montecarlomultimedia.com
+  SKIP « Monaco Run Gramaglia » [Dim 14 fév 2027] — heure inconnue
+  ~ « Le monde merveilleux des princes et princesses » [Ven 26 fév 2027] — heure non publiée → « En journée »
+  = « Le monde merveilleux des princes et princesses » [Ven 26 fév 2027] — déjà couvert par une expo en cours au même lieu
+  ~ « "Princess bride" de Rob Reiner » [Ven 26 fév 2027] — heure non publiée → « En journée »
+  = « "Princess bride" de Rob Reiner » [Ven 26 fév 2027] — déjà couvert par une expo en cours au même lieu
   = « HIP-HOP, EST-CE BIEN SERIEUX ? » [Sam 6 mar 2027] — déjà couvert par une expo en cours au même lieu
   ~ « Exhibition: Memory of places » [Dim 24 jan 2027] — heure non publiée → « En journée »
   = « Exhibition: Memory of places » [Dim 24 jan 2027] — une fiche existe déjà à ce lieu ce jour-là (nom écrit autrement)
   = « JAZZ IMPRESSIONS » [Dim 21 mar 2027] — déjà couvert par une expo en cours au même lieu
   ~ « A Wedding in the Spotlight. Rainier III and Grace Kelly. 12–19 April 1956 » [Ven 26 fév 2027] — heure non publiée → « En journée »
   = « A Wedding in the Spotlight. Rainier III and Grace Kelly. 12–19 April 1956 » [Ven 26 fév 2027] — déjà couvert par une expo en cours au même lieu
-  SKIP « JMJ 2027 à Séoul 🇰🇷 » [Mar 10 août 2027] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/jmj-2027-a-seoul https://www.fcfrealestate.com https://www.montecarlomultimedia.com
 
 AJOUTÉS : 0

@@ -703,7 +703,7 @@
  },
  "/en/events/de329460f0be86004dc89fe439035085-Musical-Happy-Hour": {
   "vuLe": "2026-08-11",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "Musical Happy Hour",
   "majLe": "2026-12-22"
  },
@@ -2347,13 +2347,13 @@
  },
  "/en/events/75f66a77327cb8d777cbdbd84c47bfbd-La-Megere-apprivoisee": {
   "vuLe": "2026-09-22",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "La Megere apprivoisee",
   "majLe": "2026-12-22"
  },
  "/en/events/4836ead904fbd9e9680fbebaf6b846fe-See-you-and-Violin-concerto": {
   "vuLe": "2026-09-22",
-  "etat": "importe",
+  "etat": "deja",
   "detail": "See you and Violin concerto",
   "majLe": "2026-12-22"
  },
@@ -2365,13 +2365,13 @@
  },
  "/en/events/0bbbb19b9309bf8d3f39a326de97002a-La-Megere-apprivoisee": {
   "vuLe": "2026-09-22",
-  "etat": "importe",
+  "etat": "deja",
   "detail": "La Megere apprivoisee",
   "majLe": "2026-12-22"
  },
  "/en/events/bdc94294740c18f2a074ace955a11a55-See-you-and-Violin-concerto": {
   "vuLe": "2026-09-22",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "See you and Violin concerto",
   "majLe": "2026-12-22"
  },
@@ -2383,7 +2383,7 @@
  },
  "/en/events/a6935bc0ee9816b542cc5d76157ee21d-Cendrillon": {
   "vuLe": "2026-09-22",
-  "etat": "importe",
+  "etat": "deja",
   "detail": "Cendrillon",
   "majLe": "2026-12-22"
  },
@@ -2413,7 +2413,7 @@
  },
  "/en/events/ca4a543a41b221b371d964285a1ad519-Cendrillon": {
   "vuLe": "2026-09-22",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "Cendrillon",
   "majLe": "2026-12-22"
  },
@@ -2929,7 +2929,7 @@
  },
  "/en/events/622e6bf899602431e9bed4f9460521c6-Celebration-Ordre-de-Malte-Monegasque": {
   "vuLe": "2026-10-19",
-  "etat": "importe",
+  "etat": "deja",
   "detail": "Celebration Ordre de Malte Monegasque",
   "majLe": "2026-12-22"
  },
@@ -2953,7 +2953,7 @@
  },
  "/en/events/00aeb7734cdf3f4d968119296a0a7194-Celebration-Ordre-de-Malte-Monegasque": {
   "vuLe": "2026-10-19",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "Celebration Ordre de Malte Monegasque",
   "majLe": "2026-12-22"
  },
@@ -2995,13 +2995,13 @@
  },
  "/en/events/f139a15dfffaba6f327adcbaf6d85d60-Gala-de-l-Academie": {
   "vuLe": "2026-10-19",
-  "etat": "importe",
+  "etat": "deja",
   "detail": "Gala de l Academie",
   "majLe": "2026-12-22"
  },
  "/en/events/1d7185b288c693abcddc54dd0dade5c4-Gala-de-l-Academie": {
   "vuLe": "2026-10-19",
-  "etat": "deja",
+  "etat": "importe",
   "detail": "Gala de l Academie",
   "majLe": "2026-12-22"
  },
@@ -4105,7 +4105,7 @@
  },
  "/en/events/6405b62d2b4a4a40621065deb39f8bce-NOCTURNE-ACOUSMATIQUE-2": {
   "vuLe": "2026-11-27",
-  "etat": "importe",
+  "etat": "deja",
   "detail": "NOCTURNE ACOUSMATIQUE 2",
   "majLe": "2026-12-22"
  },
@@ -4177,8 +4177,8 @@
  },
  "/en/events/15cb1457211f5aef39458950757345a3-CONCERT-DE-CLOTURE": {
   "vuLe": "2026-11-27",
-  "etat": "deja",
-  "detail": "CONCERT DE CLOTURE",
+  "etat": "ecarte",
+  "detail": "heure non publiée et catégorie CONCERT en exige une",
   "majLe": "2026-12-22"
  },
  "/en/events/50d640e52677275f0818e10e978c43bb-JMJ-2027-a-Seoul": {
@@ -4275,6 +4275,246 @@
   "vuLe": "2026-12-21",
   "etat": "deja",
   "detail": "Exhibition From Monaco to Cantabria When Caves Reveal Their Secrets",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/680e6c09e0509d5b0bcdfb186c1decc8-Ateliers-des-Vacances-de-Noel": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "Ateliers des Vacances de Noel",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/4f224379eda39cbbba05802c1346f5b0-Spectacle-Le-Cirque-des-Poles": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "Spectacle Le Cirque des Poles",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/c4bc38dd94fad05410b9b0f97d9a969b-Monday-at-the-archives-November-programme-B": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "Monday at the archives November programme B",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/c183c34407412f0dec8ce362eb914721-Understanding-digital-identity-with-Mconnect": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/3d384a97888a2a5b911849d59eb47dd3-Reveillon-du-nouvel-an-au-Village-de-Noel": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "Reveillon du nouvel an au Village de Noel",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/760b28673cb8c7e48456c2a9871cc7a9-Exploring-the-WhatsApp-application": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/60b2b958a4ceac34cb3075573f6b20cc-Les-Vacances-de-Monsieur-Hulot-de-Jacques-Tati": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "Les Vacances de Monsieur Hulot de Jacques Tati",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/00811cb8403215d712cae81951f24c55-Unwanted-Calls-Free-Solutions-to-Block-Them": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/0b6eac571adbd73777d5dd428261edd0-Les-jeudis-de-l-Agora": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "Les jeudis de l Agora",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/81b51098f84e0e25016378a41412c4ff-Apprendre-a-reconnaitre-les-arnaques-en-ligne": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/1a566cd7f3234206be19d004cf3ae3f4-Les-jeudis-de-l-Agora": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "Les jeudis de l Agora",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/c69acc5d46b1513cc9ac6313771ddf11-ECHANGES-AUTOUR-DE-LA-PARENTALITE-DISCUTONS-EN": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/8ea547450d81440a7c7574ff195facba-ECHANGES-AUTOUR-DE-LA-PARENTALITE-DISCUTONS-EN": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/884750a4e7344c3866ed3cdca1fd4687-RANDO-SPI": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "RANDO SPI",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/0b158f732e3d5b7435cf9acc22b03915-GUIDE-DE-SURVIE-a-l-usage-des-parents": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "GUIDE DE SURVIE a l usage des parents",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/fd76a03d0db30dadad6b79e0c5f9c24e-ECHANGES-AUTOUR-DE-LA-PARENTALITE-DISCUTONS-EN": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/4e9369c7c3d18d9af88a9257491de2c7-ATELIER-DE-PSYCHOMOTRICITE": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "ATELIER DE PSYCHOMOTRICITE",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/bc45c7d2e0f8e771ccc9db9b2e0c288f-Youth-workshops-Ceramics-in-tribute-to-Albert-Diato-suitable-from-age-15": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "Youth workshops Ceramics in tribute to Albert Diato suitable from age 15",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/f1c36d68f0a91e447c1f0a8e272e5a30-Drama-1882-de-Wael-Shawky": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "Drama 1882 de Wael Shawky",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/2e1c0e8551c22e0248c4b121df385c7e-Grand-concert-de-la-Sainte-Devote-2000-bougies-a-la-cathedrale": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "Grand concert de la Sainte Devote 2000 bougies a la cathedrale",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/d8a74fd68f2473d7cd5e58b709fba61b-GUIDE-DE-SURVIE-a-l-usage-des-parents": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "GUIDE DE SURVIE a l usage des parents",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/08b2ec6869838bffcb66ce5ca4addf8a-Celebration-oecumenique-au-Cirque": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "Celebration oecumenique au Cirque",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/9c904b4845aafa6c0291e714f08fec46-Philosophy-workshop-where-does-the-desire-for-revenge-come-from-for-7-to-11-year-olds": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "Philosophy workshop where does the desire for revenge come from for 7 to 11 year olds",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/8fd05f64d5293b127df269301baa3c7d-The-man-with-the-golden-arm-by-Otto-Preminger": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "The man with the golden arm by Otto Preminger",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/12b34b5bb2f2796668a9313057d715a4-Les-jeudis-de-l-Agora": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "Les jeudis de l Agora",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/efc5a4a51b61e2ccd5fe0dc8aff8f602-ECHANGES-AUTOUR-DE-LA-PARENTALITE-DISCUTONS-EN": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/f4a346f64d8f0a33ea49c3893b0953e4-Le-pere-The-father": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "Le pere The father",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/8fb450bbf3b11bd6408bf0bb9fa28e62-Brulez-la-Burn-her": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "Brulez la Burn her",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/860a3adb4dab63ed96b1adc402c4e333-GUIDE-DE-SURVIE-a-l-usage-des-parents": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "GUIDE DE SURVIE a l usage des parents",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/39a552f0271b9d6095077c57cf9427b0-L-Agent-secret-de-Kleber-Mendonca-Filho": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "L Agent secret de Kleber Mendonca Filho",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/8102a622f9318e1c1dc83efed7435fb6-GUIDE-DE-SURVIE-a-l-usage-des-parents": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "GUIDE DE SURVIE a l usage des parents",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/b069cabaa3179c328f5b4e7aaed05720-Espoir-d-Andre-Malraux": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "Espoir d Andre Malraux",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/98851a96d52b33728bbd6fb30c1bf314-Monaco-Run-Gramaglia": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "Monaco Run Gramaglia",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/b67c88949a276a2ff836c8397f04cdc4-Mon-Oncle-de-Jacques-Tati": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "Mon Oncle de Jacques Tati",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/4442152f2f9100435e8a6022bf292905-Le-monde-merveilleux-des-princes-et-princesses": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "Le monde merveilleux des princes et princesses",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/43ac10d72a683b6be07181b416de17e2-Princess-bride-de-Rob-Reiner": {
+  "vuLe": "2026-12-22",
+  "etat": "deja",
+  "detail": "Princess bride de Rob Reiner",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/73179251772ee55d6a0a567a7714774c-Monte-Carlo-Spring-Arts-Festival-43rd-edition": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "Monte Carlo Spring Arts Festival 43rd edition",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/b2fdd3353a0879ef38551825ed3441b1-Nos-Soleils-Carla-Simon": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "Nos Soleils Carla Simon",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/8f1785d7f9258486392f1895427a9ac0-Ariol-s-Show": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "Ariol s Show",
+  "majLe": "2026-12-22"
+ },
+ "/en/events/9910dbc6e09cab52fb664e0d2dc8c120-Les-Tueurs-de-Robert-Siodmak": {
+  "vuLe": "2026-12-22",
+  "etat": "importe",
+  "detail": "Les Tueurs de Robert Siodmak",
   "majLe": "2026-12-22"
  }
 }
