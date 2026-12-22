@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T22:56:43.755Z",
+  "generatedAt": "2026-12-22T05:09:10.342Z",
   "events": [
     {
-      "date": "Lun 21 déc",
-      "iso": "2026-12-21",
+      "date": "Mar 22 déc",
+      "iso": "2026-12-22",
       "time": "En journée",
       "title": "LA PATINOIRE DU PORT HERCULE VILLAGE DE NOËL",
       "venue": "Quai Albert Ier",
@@ -11,8 +11,8 @@
       "emoji": "⛸️"
     },
     {
-      "date": "Lun 21 déc",
-      "iso": "2026-12-21",
+      "date": "Mar 22 déc",
+      "iso": "2026-12-22",
       "time": "11h00 — 22h30",
       "title": "VILLAGE DE NOËL LA FORÊT ENCHANTÉE PORT HERCULE",
       "venue": "Quai Albert Ier",
@@ -20,8 +20,8 @@
       "emoji": "🎄"
     },
     {
-      "date": "Lun 21 déc",
-      "iso": "2026-12-21",
+      "date": "Mar 22 déc",
+      "iso": "2026-12-22",
       "time": "09h00 — 19h00",
       "title": "JARDIN EXOTIQUE ET GROTTE",
       "venue": "62 bd du Jardin Exotique",
@@ -29,8 +29,8 @@
       "emoji": "🌵"
     },
     {
-      "date": "Lun 21 déc",
-      "iso": "2026-12-21",
+      "date": "Mar 22 déc",
+      "iso": "2026-12-22",
       "time": "09h30 — 17h30",
       "title": "UN MARIAGE SOUS LES PROJECTEURS",
       "venue": "Institut Audiovisuel",
@@ -38,17 +38,17 @@
       "emoji": "🎬"
     },
     {
-      "date": "Lun 21 déc",
-      "iso": "2026-12-21",
+      "date": "Mar 22 déc",
+      "iso": "2026-12-22",
       "time": "10h00",
-      "title": "MUSÉES 4 OUVERTS À MONACO",
+      "title": "MUSÉES 6 OUVERTS À MONACO",
       "venue": "Musées de Monaco",
       "quarter": "Monaco",
       "emoji": "🏛️"
     },
     {
-      "date": "Lun 21 déc",
-      "iso": "2026-12-21",
+      "date": "Mar 22 déc",
+      "iso": "2026-12-22",
       "time": "11h00 — 19h00",
       "title": "LE JEU DE LA ROSE ET DU CARRÉ 8 FLAGS",
       "venue": "Villa Paloma",
@@ -56,8 +56,8 @@
       "emoji": "🚩"
     },
     {
-      "date": "Lun 21 déc",
-      "iso": "2026-12-21",
+      "date": "Mar 22 déc",
+      "iso": "2026-12-22",
       "time": "11h00 — 19h00",
       "title": "VICTOR BRAUNER L'AVENTURE MAGIQUE",
       "venue": "Villa Paloma",
@@ -65,13 +65,13 @@
       "emoji": "🖼️"
     },
     {
-      "date": "Lun 21 déc",
-      "iso": "2026-12-21",
-      "time": "08h00 — 20h00",
-      "title": "BIEN-ÊTRE MONACO SPAS & STUDIOS",
-      "venue": "Monte-Carlo",
-      "quarter": "Monte-Carlo",
-      "emoji": "💆"
+      "date": "Mar 22 déc",
+      "iso": "2026-12-22",
+      "time": "12h30",
+      "title": "COURS DE DANSE 2 COURS À MONACO",
+      "venue": "Associations de danse",
+      "quarter": "Monaco",
+      "emoji": "💃"
     }
   ]
 }
