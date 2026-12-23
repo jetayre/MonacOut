@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:51:44.545Z",
+  "generatedAt": "2026-12-23T21:13:08.772Z",
   "events": [
     {
       "date": "Mer 23 déc",
@@ -9,6 +9,15 @@
       "venue": "Quai Albert Ier",
       "quarter": "La Condamine",
       "emoji": "⛸️"
+    },
+    {
+      "date": "Mer 23 déc",
+      "iso": "2026-12-23",
+      "time": "18h00",
+      "title": "CONCERT DE NOËL CATHÉDRALE",
+      "venue": "Cathédrale Saint-Nicolas",
+      "quarter": "Monaco-Ville",
+      "emoji": "⛪"
     },
     {
       "date": "Mer 23 déc",
@@ -63,15 +72,6 @@
       "venue": "Villa Paloma",
       "quarter": "Monaco",
       "emoji": "🖼️"
-    },
-    {
-      "date": "Mer 23 déc",
-      "iso": "2026-12-23",
-      "time": "14h00",
-      "title": "COURS DE DANSE 2 COURS À MONACO",
-      "venue": "Associations de danse",
-      "quarter": "Monaco",
-      "emoji": "💃"
     }
   ]
 }
