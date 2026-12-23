@@ -5,11 +5,11 @@ PrinciPocket : 246 fiches scannées.
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Spectacle « Le Cirque des Pôles » » [Dim 27 déc 2026] — déjà couvert par une expo en cours au même lieu
-  ~ « Monday at the archives: November programme B » [Lun 28 déc 2026] — heure non publiée → « En journée »
-  = « Monday at the archives: November programme B » [Lun 28 déc 2026] — déjà couvert par une expo en cours au même lieu
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Understanding digital identity with Mconnect » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Getting started with Monaco Telecom TV » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
+  ~ « Monday at the archives: November programme B » [Lun 28 déc 2026] — heure non publiée → « En journée »
+  = « Monday at the archives: November programme B » [Lun 28 déc 2026] — déjà couvert par une expo en cours au même lieu
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   SKIP « Les ateliers CycloShow » [Sam 9 jan 2027] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/les-ateliers-cycloshow-3 https://www.fcfrealestate.com https://www.montecarlomultimedia.com
   SKIP « Patinoire de Monaco » [Dim 7 mar 2027] — heure inconnue
