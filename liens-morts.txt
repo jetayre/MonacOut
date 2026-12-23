@@ -1,5 +1,5 @@
 LIENS MORTS DES FICHES MonacOut
-Contrôle du 2026-12-23 — 82 liens, 2088 fiches.
+Contrôle du 2026-12-23 — 81 liens, 2088 fiches.
 Un lien mort = « Réserver » ouvre une page vide. À remplacer par le site officiel
 du lieu (jamais un agrégateur, jamais un lien inventé — règle 16).
 
@@ -13,5 +13,6 @@ du lieu (jamais un agrégateur, jamais un lien inventé — règle 16).
      · https://opmc.mc/en/concert/ — HTTP 503 — serveur momentanément indisponible — 58 fiche(s)
      · https://opmc.mc/venue/eglise-saint-charles-monaco/ — HTTP 503 — serveur momentanément indisponible — 2 fiche(s)
      · https://www.montecarlobridgeclub.com — ETIMEDOUT — 25 fiche(s)
+     · https://www.mediatheque.mc/ — AbortError — 7 fiche(s)
      · https://aritual.fr/ — ETIMEDOUT — 1 fiche(s)
      · https://yume.mc/ — UND_ERR_CONNECT_TIMEOUT — 1 fiche(s)
