@@ -1,31 +1,32 @@
 CONTRÔLE DE QUALITÉ DES FICHES MonacOut
-2077 fiches inspectées le 2026-12-24.
+2082 fiches inspectées le 2026-12-24.
 Ce fichier SIGNALE, il ne corrige rien. L'agent chercheur l'utilise pour enrichir.
 
 ■ FICHES INTROUVABLES — une période est annoncée mais une seule fiche existe (2)
    · Ven 25 déc · CINÉMA — AUCUN programme ce jour-là. La carte a déjà disparu deux fois en juillet : vérifier update-cinema.mjs
    · Sam 26 déc · CINÉMA — AUCUN programme ce jour-là. La carte a déjà disparu deux fois en juillet : vérifier update-cinema.mjs
 
-■ DOUBLONS PROBABLES — même lieu, même jour qu'une série existante (3)
+■ DOUBLONS PROBABLES — même lieu, même jour qu'une série existante (4)
    · Mer 30 déc · COMPRENDRE L IDENTITE NUMERIQUE AVEC MCONNECT — même lieu et même jour qu'une série de 3 fiches « APPELS INDESIRABLES DES SOLUTIONS GRATUITES POUR LES BLOQUER » (id 962005)
    · Jeu 31 déc · EIFFEL FOLLIE'S 2ᵉ SÉANCE — même lieu et même jour qu'une série de 3 fiches « EIFFEL FOLLIE'S » (id 990003)
    · Sam 9 jan · THE FABULOUS JOURNEY OF MELODY THE FAIRY — même lieu et même jour qu'une série de 4 fiches « AVEC PLAISIRS » (id 800005)
+   · Mar 26 jan · MUSICAL HAPPY HOUR — même lieu et même jour qu'une série de 3 fiches « HAPPY HOUR MUSICAL OPMC » (id 800031)
 
 ■ FICHES SANS CONTENU — la description répète le titre (58)
    · Lun 28 déc · ATELIERS DES VACANCES DE NOEL — description = titre (id 800000)
    · Mer 30 déc · MONACO AND SPAIN FIVE CENTURIES OF SHARED HISTORY — description = titre (id 800085)
    · Dim 3 jan · VISIONS OF MOUNTAINS AND LIGHT — description = titre (id 800108)
    · Mar 5 jan · LES VACANCES DE MONSIEUR HULOT DE JACQUES TATI — description = titre (id 800002)
+   · Jeu 7 jan · LES JEUDIS DE L AGORA — description = titre (id 800004)
    · Sam 9 jan · THE FABULOUS JOURNEY OF MELODY THE FAIRY — description = titre (id 800005)
    · Sam 9 jan · VOLLEY BALL 2MA JOURNEE 11 ASS SPORTIVE DE MONACO ASUL LYON … — description = titre (id 800131)
-   · Mar 12 jan · MUSICAL HAPPY HOUR — description = titre (id 800031)
-   · Jeu 14 jan · LES JEUDIS DE L AGORA — description = titre (id 800004)
-   · Ven 15 jan · ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN — description = titre (id 800008)
+   · Mar 12 jan · ECHANGES AUTOUR DE LA PARENTALITE DISCUTONS EN — description = titre (id 800007)
    · Sam 16 jan · RANDO SPI — description = titre (id 800012)
    · Mar 19 jan · DRAMA 1882 DE WAEL SHAWKY — description = titre (id 800028)
    · Jeu 21 jan · ATELIER DE PSYCHOMOTRICITE — description = titre (id 800027)
    · Lun 25 jan · CELEBRATION OECUMENIQUE AU CIRQUE — description = titre (id 800030)
    · Mar 26 jan · LAURENCE JENKELL POP ART AND COLOURS — description = titre (id 800041)
+   · Mar 26 jan · MUSICAL HAPPY HOUR — description = titre (id 800031)
    · Mer 27 jan · ATELIER PHILO D OU VIENT LE DESIR DE VENGEANCE POUR LES 7 11… — description = titre (id 800084)
    · Mer 27 jan · GRAND CONCERT DE LA SAINTE DEVOTE 2000 BOUGIES A LA CATHEDRALE — description = titre (id 800029)
    · Sam 30 jan · VOLLEY BALL EFB JOURNEE 13 ASS SPORTIVE DE MONACO VBC CHALON… — description = titre (id 800135)
@@ -54,9 +55,9 @@ Ce fichier SIGNALE, il ne corrige rien. L'agent chercheur l'utilise pour enrichi
    · Mar 16 mar · LES TUEURS DE ROBERT SIODMAK — description = titre (id 800061)
    · Mer 17 mar · CONCERT D ORGUE — description = titre (id 800148)
    · Jeu 18 mar · MUSIQUE SACREE — description = titre (id 800146)
+   · Jeu 18 mar · NOCTURNE ACOUSMATIQUE 2 — description = titre (id 800151)
    · Jeu 18 mar · NOCTURNE ACOUSMATIQUE 1 — description = titre (id 800152)
    · Ven 19 mar · VEPRES A LA VIERGE — description = titre (id 800153)
-   · Ven 19 mar · NOCTURNE ACOUSMATIQUE 2 — description = titre (id 800151)
    · Sam 20 mar · CARTE BLANCHE A L ACADEMIE — description = titre (id 800155)
    · Sam 20 mar · CONCERT AUX BOUGIES — description = titre (id 800154)
    · Jeu 25 mar · OR LUMIERE — description = titre (id 800156)
@@ -66,8 +67,8 @@ Ce fichier SIGNALE, il ne corrige rien. L'agent chercheur l'utilise pour enrichi
    · Dim 28 mar · MENDELSSOHN FAURE 2 — description = titre (id 800161)
    · Dim 28 mar · MUSIQUE INDIENNE — description = titre (id 800159)
    · Lun 29 mar · CONCERT DE CLOTURE — description = titre (id 800162)
-   · Sam 17 avr · VOLLEY BALL EFB JOURNEE 19 ASS SPORTIVE DE MONACO VOLLEY MUL… — description = titre (id 800142)
    · Sam 17 avr · VOLLEY BALL 2MA JOURNEE 21 ASS SPORTIVE DE MONACO AIX UNIVER… — description = titre (id 800144)
+   · Sam 24 avr · VOLLEY BALL EFB JOURNEE 19 ASS SPORTIVE DE MONACO VOLLEY MUL… — description = titre (id 800142)
    · Sam 24 avr · VOLLEY BALL EFB JOURNEE 22 ASS SPORTIVE DE MONACO VOLLEY BAL… — description = titre (id 800145)
    · Mar 7 déc · EXHIBITION FROM MONACO TO CANTABRIA WHEN CAVES REVEAL THEIR … — description = titre (id 800001)
 
@@ -78,7 +79,7 @@ Ce fichier SIGNALE, il ne corrige rien. L'agent chercheur l'utilise pour enrichi
    · Jeu 24 déc · BREATHWORK MÉDITATION MC DANCE MONACO — MC Dance Monaco (id 5058)
    · Jeu 24 déc · PETIT-DÉJ & CAFÉ 14 ADRESSES À MONACO — Cafés & petits-déjeuners (id 1304430)
    · Mar 5 jan · LES VACANCES DE MONSIEUR HULOT DE JACQUES TATI — Théâtre des Variétés (id 800002)
-   · Jeu 14 jan · LES JEUDIS DE L AGORA — Agora - Maison Diocésaine (id 800004)
+   · Jeu 7 jan · LES JEUDIS DE L AGORA — Agora - Maison Diocésaine (id 800004)
    · Sam 16 jan · RANDO SPI — Eglise Saint-Nicolas (id 800012)
    · Mar 19 jan · DRAMA 1882 DE WAEL SHAWKY — Théâtre des Variétés (id 800028)
    · Lun 25 jan · CELEBRATION OECUMENIQUE AU CIRQUE — Chapiteau de Fontvielle (id 800030)
@@ -89,5 +90,5 @@ Ce fichier SIGNALE, il ne corrige rien. L'agent chercheur l'utilise pour enrichi
    · Mer 3 mar · MONTE CARLO SPRING ARTS FESTIVAL 43RD EDITION — Académie Rainier III (id 800055)
    · Ven 12 mar · NOS SOLEILS CARLA SIMON — Théâtre des Variétés (id 800057)
    · Mar 16 mar · LES TUEURS DE ROBERT SIODMAK — Théâtre des Variétés (id 800061)
+   · Jeu 18 mar · NOCTURNE ACOUSMATIQUE 2 — Théâtre des Variétés (id 800151)
    · Jeu 18 mar · NOCTURNE ACOUSMATIQUE 1 — Théâtre des Variétés (id 800152)
-   · Ven 19 mar · NOCTURNE ACOUSMATIQUE 2 — Théâtre des Variétés (id 800151)

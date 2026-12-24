@@ -1,17 +1,17 @@
 CE QUI ATTEND UNE RÉPONSE — 2026-12-24
-18 dossiers · 1 à rouvrir · 3 injoignable(s)
+18 dossiers · 1 à rouvrir · 6 injoignable(s)
 
 🚨 Ce rapport ne publie RIEN. « À rouvrir » veut dire « va regarder »,
    jamais « c'est bon » : un signe n'est pas une preuve.
 
-·  inchangé
+⚠️  INJOIGNABLE (HTTP 503) — ce n'est PAS une réponse négative
    LENA Céramiques — dates d'ateliers
    https://lena.mc/
    état connu : Aucune séance publiée après le 23 mai 2026 (constaté le 1er nov 2026).
    rouvrir si : Une date de séance à venir apparaît sur le site.
    ⚠️ RÈGLE 15 : leur 3e lieu, COMBO, est à BEAUSOLEIL. Ne reprendre que Déli Robuchon et Eeny Meeny.
 
-·  inchangé
+⚠️  INJOIGNABLE (fetch failed) — ce n'est PAS une réponse négative
    Aritual — dates de sessions
    https://aritual.fr/
    état connu : « Dates, prix et adresse de la prochaine session à consulter » — rien de daté.
@@ -71,7 +71,7 @@ CE QUI ATTEND UNE RÉPONSE — 2026-12-24
    rouvrir si : Une salle apparaît. Une fiche sans lieu ne peut pas exister (règle 13).
    Le café du mardi, lui, est déjà dans l'app (10 nov, 8h45).
 
-·  inchangé
+⚠️  INJOIGNABLE (HTTP 503) — ce n'est PAS une réponse négative
    AS Monaco Tennis de table — calendrier du championnat
    https://asmonacott.com/
    état connu : Relevé : rencontres les 21 nov, 5 et 12 déc. ⚠️ NON VÉRIFIÉ : asmonacott.com/calendrier répond 404 le 8 nov 2026, et aucune salle ni heure n'est publiée.
