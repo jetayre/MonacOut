@@ -1,7 +1,12 @@
-DOUBLONS PROBABLES — 2026-12-18
+DOUBLONS PROBABLES — 2026-12-24
 Même jour, même heure, mêmes mots porteurs dans le titre — même si le
 libellé du lieu diffère. Ce contrôle NE SUPPRIME RIEN : deux fiches le
 même soir sont parfois deux vrais événements. À trancher à la main.
+
+■ Mar 26 jan 2027 18h30 — 19h45
+       3533  HAPPY HOUR MUSICAL OPMC                      Auditorium Rainier III
+     800031  MUSICAL HAPPY HOUR                           Auditorium Rainier III
+   mots communs : HAPPY, HOUR, MUSICAL
 
 ■ Jeu 18 mar 2027 22h00 — 23h20
      800151  NOCTURNE ACOUSMATIQUE 2                      Théâtre des Variétés
@@ -14,4 +19,4 @@ même soir sont parfois deux vrais événements. À trancher à la main.
    mots communs : ASS, BALL, EFB, JOURNEE, SPORTIVE, VOLLEY
 
 
-2 paire(s).
+3 paire(s).
