@@ -1,5 +1,4 @@
-PrinciPocket : 241 fiches scannées.
-  = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
+PrinciPocket : 240 fiches scannées.
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Spectacle « Le Cirque des Pôles » » [Dim 27 déc 2026] — déjà couvert par une expo en cours au même lieu
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
@@ -9,8 +8,8 @@ PrinciPocket : 241 fiches scannées.
   ~ « Monday at the archives: November programme B » [Lun 28 déc 2026] — heure non publiée → « En journée »
   = « Monday at the archives: November programme B » [Lun 28 déc 2026] — déjà couvert par une expo en cours au même lieu
   SKIP « Les ateliers CycloShow » [Sam 9 jan 2027] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/les-ateliers-cycloshow-3 https://www.fcfrealestate.com https://www.montecarlomultimedia.com
-  SKIP « Patinoire de Monaco » [Dim 7 mar 2027] — heure inconnue
   SKIP « THE ILIAD » [Dim 17 jan 2027] — heure inconnue
+  SKIP « Patinoire de Monaco » [Dim 7 mar 2027] — heure inconnue
   SKIP « GUIDE DE SURVIE à l'usage des parents » [Sam 16 jan 2027] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/guide-de-survie-a-lusage-des-parents-2 https://www.fcfrealestate.com https://www.montecarlomultimedia.com
   SKIP « GUIDE DE SURVIE à l'usage des parents » [Sam 23 jan 2027] — aucun lieu sur la fiche · ORGANISATEUR À SUIVRE : https://diocese.mc/evenement/guide-de-survie-a-lusage-des-parents-3 https://www.fcfrealestate.com https://www.montecarlomultimedia.com
   = « The man with the golden arm, by Otto Preminger » [Jeu 28 jan 2027] — déjà couvert par une expo en cours au même lieu

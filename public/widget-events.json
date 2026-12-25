@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T05:08:17.679Z",
+  "generatedAt": "2026-12-25T11:17:10.493Z",
   "events": [
     {
-      "date": "Jeu 24 déc",
-      "iso": "2026-12-24",
+      "date": "Ven 25 déc",
+      "iso": "2026-12-25",
       "time": "En journée",
       "title": "LA PATINOIRE DU PORT HERCULE VILLAGE DE NOËL",
       "venue": "Quai Albert Ier",
@@ -11,8 +11,8 @@
       "emoji": "⛸️"
     },
     {
-      "date": "Jeu 24 déc",
-      "iso": "2026-12-24",
+      "date": "Ven 25 déc",
+      "iso": "2026-12-25",
       "time": "11h00 — 22h30",
       "title": "VILLAGE DE NOËL LA FORÊT ENCHANTÉE PORT HERCULE",
       "venue": "Quai Albert Ier",
@@ -20,8 +20,8 @@
       "emoji": "🎄"
     },
     {
-      "date": "Jeu 24 déc",
-      "iso": "2026-12-24",
+      "date": "Ven 25 déc",
+      "iso": "2026-12-25",
       "time": "09h00 — 19h00",
       "title": "JARDIN EXOTIQUE ET GROTTE",
       "venue": "62 bd du Jardin Exotique",
@@ -29,31 +29,13 @@
       "emoji": "🌵"
     },
     {
-      "date": "Jeu 24 déc",
-      "iso": "2026-12-24",
+      "date": "Ven 25 déc",
+      "iso": "2026-12-25",
       "time": "09h30 — 17h30",
       "title": "UN MARIAGE SOUS LES PROJECTEURS",
       "venue": "Institut Audiovisuel",
       "quarter": "Monaco",
       "emoji": "🎬"
-    },
-    {
-      "date": "Jeu 24 déc",
-      "iso": "2026-12-24",
-      "time": "11h00 — 19h00",
-      "title": "LE JEU DE LA ROSE ET DU CARRÉ 8 FLAGS",
-      "venue": "Villa Paloma",
-      "quarter": "Monaco",
-      "emoji": "🚩"
-    },
-    {
-      "date": "Jeu 24 déc",
-      "iso": "2026-12-24",
-      "time": "11h00 — 19h00",
-      "title": "VICTOR BRAUNER L'AVENTURE MAGIQUE",
-      "venue": "Villa Paloma",
-      "quarter": "Monaco",
-      "emoji": "🖼️"
     },
     {
       "date": "Ven 25 déc",
@@ -65,13 +47,31 @@
       "emoji": "🏛️"
     },
     {
-      "date": "Jeu 24 déc",
-      "iso": "2026-12-24",
-      "time": "En journée",
-      "title": "WELLNESS BARS 5 ADRESSES À MONACO",
-      "venue": "Jus, matcha & bowls",
+      "date": "Ven 25 déc",
+      "iso": "2026-12-25",
+      "time": "11h00 — 19h00",
+      "title": "LE JEU DE LA ROSE ET DU CARRÉ 8 FLAGS",
+      "venue": "Villa Paloma",
       "quarter": "Monaco",
-      "emoji": "🥤"
+      "emoji": "🚩"
+    },
+    {
+      "date": "Ven 25 déc",
+      "iso": "2026-12-25",
+      "time": "11h00 — 19h00",
+      "title": "VICTOR BRAUNER L'AVENTURE MAGIQUE",
+      "venue": "Villa Paloma",
+      "quarter": "Monaco",
+      "emoji": "🖼️"
+    },
+    {
+      "date": "Ven 25 déc",
+      "iso": "2026-12-25",
+      "time": "08h00 — 20h00",
+      "title": "BIEN-ÊTRE MONACO SPAS & STUDIOS",
+      "venue": "Monte-Carlo",
+      "quarter": "Monte-Carlo",
+      "emoji": "💆"
     }
   ]
 }
