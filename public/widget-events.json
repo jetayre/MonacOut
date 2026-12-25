@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:15:11.675Z",
+  "generatedAt": "2026-12-25T05:08:17.679Z",
   "events": [
     {
       "date": "Jeu 24 déc",
@@ -40,15 +40,6 @@
     {
       "date": "Jeu 24 déc",
       "iso": "2026-12-24",
-      "time": "10h00",
-      "title": "MUSÉES 6 OUVERTS À MONACO",
-      "venue": "Musées de Monaco",
-      "quarter": "Monaco",
-      "emoji": "🏛️"
-    },
-    {
-      "date": "Jeu 24 déc",
-      "iso": "2026-12-24",
       "time": "11h00 — 19h00",
       "title": "LE JEU DE LA ROSE ET DU CARRÉ 8 FLAGS",
       "venue": "Villa Paloma",
@@ -65,13 +56,22 @@
       "emoji": "🖼️"
     },
     {
+      "date": "Ven 25 déc",
+      "iso": "2026-12-25",
+      "time": "10h00",
+      "title": "MUSÉES 4 OUVERTS À MONACO",
+      "venue": "Musées de Monaco",
+      "quarter": "Monaco",
+      "emoji": "🏛️"
+    },
+    {
       "date": "Jeu 24 déc",
       "iso": "2026-12-24",
-      "time": "18h00",
-      "title": "COURS DE DANSE 2 COURS À MONACO",
-      "venue": "Associations de danse",
+      "time": "En journée",
+      "title": "WELLNESS BARS 5 ADRESSES À MONACO",
+      "venue": "Jus, matcha & bowls",
       "quarter": "Monaco",
-      "emoji": "💃"
+      "emoji": "🥤"
     }
   ]
 }
