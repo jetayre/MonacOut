@@ -1,5 +1,5 @@
 LIENS MORTS DES FICHES MonacOut
-Contrôle du 2026-12-25 — 81 liens, 2071 fiches.
+Contrôle du 2026-12-26 — 82 liens, 2071 fiches.
 Un lien mort = « Réserver » ouvre une page vide. À remplacer par le site officiel
 du lieu (jamais un agrégateur, jamais un lien inventé — règle 16).
 
@@ -11,4 +11,3 @@ du lieu (jamais un agrégateur, jamais un lien inventé — règle 16).
    n'a pas pu être lue, c'est tout. Si la même adresse revient plusieurs jours de
    suite, il faut aller voir.
      · https://www.mediatheque.mc/ — UND_ERR_CONNECT_TIMEOUT — 7 fiche(s)
-     · https://yogamontecarlo.com/contact-us/ — UND_ERR_CONNECT_TIMEOUT — 1 fiche(s)
