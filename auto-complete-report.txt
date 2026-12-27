@@ -1,5 +1,4 @@
-PrinciPocket : 240 fiches scannées.
-  = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
+PrinciPocket : 238 fiches scannées.
   = « Spectacle « Le Cirque des Pôles » » [Dim 27 déc 2026] — déjà couvert par une expo en cours au même lieu
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Understanding digital identity with Mconnect » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
