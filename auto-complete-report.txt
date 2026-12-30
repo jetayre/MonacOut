@@ -1,4 +1,4 @@
-PrinciPocket : 233 fiches scannées.
+PrinciPocket : 231 fiches scannées.
   = « Unwanted Calls : Free Solutions to Block Them » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Understanding digital identity with Mconnect » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket
   = « Getting started with Monaco Telecom TV » — lu directement par scripts/maison-du-numerique.mjs, pas par PrinciPocket

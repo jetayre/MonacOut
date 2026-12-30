@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T00:37:31.269Z",
+  "generatedAt": "2026-12-30T11:29:21.032Z",
   "events": [
     {
-      "date": "Mar 29 déc",
-      "iso": "2026-12-29",
+      "date": "Mer 30 déc",
+      "iso": "2026-12-30",
       "time": "En journée",
       "title": "LA PATINOIRE DU PORT HERCULE VILLAGE DE NOËL",
       "venue": "Quai Albert Ier",
@@ -11,8 +11,8 @@
       "emoji": "⛸️"
     },
     {
-      "date": "Mar 29 déc",
-      "iso": "2026-12-29",
+      "date": "Mer 30 déc",
+      "iso": "2026-12-30",
       "time": "11h00 — 22h30",
       "title": "VILLAGE DE NOËL LA FORÊT ENCHANTÉE PORT HERCULE",
       "venue": "Quai Albert Ier",
@@ -20,8 +20,8 @@
       "emoji": "🎄"
     },
     {
-      "date": "Mar 29 déc",
-      "iso": "2026-12-29",
+      "date": "Mer 30 déc",
+      "iso": "2026-12-30",
       "time": "09h00 — 19h00",
       "title": "JARDIN EXOTIQUE ET GROTTE",
       "venue": "62 bd du Jardin Exotique",
@@ -29,8 +29,8 @@
       "emoji": "🌵"
     },
     {
-      "date": "Mar 29 déc",
-      "iso": "2026-12-29",
+      "date": "Mer 30 déc",
+      "iso": "2026-12-30",
       "time": "09h30 — 17h30",
       "title": "UN MARIAGE SOUS LES PROJECTEURS",
       "venue": "Institut Audiovisuel",
@@ -38,8 +38,8 @@
       "emoji": "🎬"
     },
     {
-      "date": "Mar 29 déc",
-      "iso": "2026-12-29",
+      "date": "Mer 30 déc",
+      "iso": "2026-12-30",
       "time": "10h00",
       "title": "MUSÉES 6 OUVERTS À MONACO",
       "venue": "Musées de Monaco",
@@ -47,8 +47,8 @@
       "emoji": "🏛️"
     },
     {
-      "date": "Mar 29 déc",
-      "iso": "2026-12-29",
+      "date": "Mer 30 déc",
+      "iso": "2026-12-30",
       "time": "11h00 — 19h00",
       "title": "LE JEU DE LA ROSE ET DU CARRÉ 8 FLAGS",
       "venue": "Villa Paloma",
@@ -56,8 +56,8 @@
       "emoji": "🚩"
     },
     {
-      "date": "Mar 29 déc",
-      "iso": "2026-12-29",
+      "date": "Mer 30 déc",
+      "iso": "2026-12-30",
       "time": "11h00 — 19h00",
       "title": "VICTOR BRAUNER L'AVENTURE MAGIQUE",
       "venue": "Villa Paloma",
@@ -65,13 +65,13 @@
       "emoji": "🖼️"
     },
     {
-      "date": "Mar 29 déc",
-      "iso": "2026-12-29",
-      "time": "12h30",
-      "title": "COURS DE DANSE 2 COURS À MONACO",
-      "venue": "Associations de danse",
-      "quarter": "Monaco",
-      "emoji": "💃"
+      "date": "Mer 30 déc",
+      "iso": "2026-12-30",
+      "time": "13h00 — 18h00",
+      "title": "MONACO AND SPAIN FIVE CENTURIES OF SHARED HISTORY",
+      "venue": "Auditorium Rainier III",
+      "quarter": "Monte-Carlo",
+      "emoji": "🎻"
     }
   ]
 }
